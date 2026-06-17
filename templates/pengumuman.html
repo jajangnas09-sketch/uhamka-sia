@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}Pengumuman — SCI SIA{% endblock %}
+{% block page %}pengumuman{% endblock %}
+{% block page_title %}Pengumuman{% endblock %}
+{% block content %}
+<div class="card">
+  <div class="card-header">
+    <div class="card-title">📢 Daftar Pengumuman</div>
+    <div style="display:flex;gap:6px">
+      <span class="badge badge-danger">Penting</span>
+      <span class="badge badge-neutral">Umum</span>
+    </div>
+  </div>
+  <div class="card-body">
+    <div id="pengumuman-list"><div class="loading-state"><div class="spinner"></div></div></div>
+  </div>
+</div>
+{% endblock %}

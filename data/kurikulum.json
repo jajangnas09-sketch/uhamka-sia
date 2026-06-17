@@ -1,0 +1,174 @@
+{
+  "prodi": "Sistem dan Teknologi Informasi",
+  "total_sks": 144,
+  "kelompok": [
+    {
+      "nama": "Mata Kuliah Wajib Umum",
+      "sks": 10,
+      "matakuliah": [
+        {
+          "kode": "MPK101",
+          "nama": "Pendidikan Agama Islam",
+          "sks": 2,
+          "semester": 1
+        },
+        {
+          "kode": "MPK102",
+          "nama": "Pendidikan Pancasila",
+          "sks": 2,
+          "semester": 1
+        },
+        {
+          "kode": "MPK103",
+          "nama": "Bahasa Indonesia",
+          "sks": 2,
+          "semester": 1
+        },
+        {
+          "kode": "MPK104",
+          "nama": "Bahasa Inggris I",
+          "sks": 2,
+          "semester": 1
+        },
+        {
+          "kode": "MPK105",
+          "nama": "Kewirausahaan",
+          "sks": 2,
+          "semester": 3
+        }
+      ]
+    },
+    {
+      "nama": "Mata Kuliah Al-Islam & Kemuhammadiyahan",
+      "sks": 8,
+      "matakuliah": [
+        {
+          "kode": "AIK101",
+          "nama": "Al-Islam & Kemuhammadiyahan I",
+          "sks": 2,
+          "semester": 2
+        },
+        {
+          "kode": "AIK102",
+          "nama": "Al-Islam & Kemuhammadiyahan II",
+          "sks": 2,
+          "semester": 3
+        },
+        {
+          "kode": "AIK103",
+          "nama": "Al-Islam & Kemuhammadiyahan III",
+          "sks": 2,
+          "semester": 4
+        },
+        {
+          "kode": "AIK104",
+          "nama": "Al-Islam & Kemuhammadiyahan IV",
+          "sks": 2,
+          "semester": 5
+        }
+      ]
+    },
+    {
+      "nama": "Mata Kuliah Wajib Prodi",
+      "sks": 100,
+      "matakuliah": [
+        {
+          "kode": "STI101",
+          "nama": "Matematika Diskrit",
+          "sks": 3,
+          "semester": 1
+        },
+        {
+          "kode": "STI102",
+          "nama": "Algoritma & Pemrograman",
+          "sks": 4,
+          "semester": 1
+        },
+        {
+          "kode": "STI103",
+          "nama": "Pengantar Teknologi Informasi",
+          "sks": 3,
+          "semester": 1
+        },
+        {
+          "kode": "STI201",
+          "nama": "Struktur Data",
+          "sks": 4,
+          "semester": 2
+        },
+        {
+          "kode": "STI202",
+          "nama": "Basis Data",
+          "sks": 4,
+          "semester": 2
+        },
+        {
+          "kode": "STI203",
+          "nama": "Jaringan Komputer",
+          "sks": 3,
+          "semester": 2
+        },
+        {
+          "kode": "STI301",
+          "nama": "Pemrograman Web",
+          "sks": 4,
+          "semester": 3
+        },
+        {
+          "kode": "STI302",
+          "nama": "Rekayasa Perangkat Lunak",
+          "sks": 3,
+          "semester": 3
+        },
+        {
+          "kode": "STI401",
+          "nama": "Machine Learning",
+          "sks": 4,
+          "semester": 4
+        },
+        {
+          "kode": "STI402",
+          "nama": "Cloud Computing",
+          "sks": 3,
+          "semester": 4
+        },
+        {
+          "kode": "STI501",
+          "nama": "Skripsi",
+          "sks": 6,
+          "semester": 8
+        }
+      ]
+    },
+    {
+      "nama": "Mata Kuliah Pilihan",
+      "sks": 12,
+      "matakuliah": [
+        {
+          "kode": "PIL101",
+          "nama": "Computer Vision",
+          "sks": 3,
+          "semester": 6
+        },
+        {
+          "kode": "PIL102",
+          "nama": "Natural Language Processing",
+          "sks": 3,
+          "semester": 6
+        },
+        {
+          "kode": "PIL103",
+          "nama": "IoT & Embedded Systems",
+          "sks": 3,
+          "semester": 7
+        },
+        {
+          "kode": "PIL104",
+          "nama": "Blockchain Technology",
+          "sks": 3,
+          "semester": 7
+        }
+      ]
+    }
+  ]
+}

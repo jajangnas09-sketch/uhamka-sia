@@ -1,0 +1,2942 @@
+{
+  "2303045007": [
+    {
+      "hari": "Senin",
+      "jam": "08:00-10:30",
+      "matakuliah": "Machine Learning",
+      "ruang": "G.301",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "10:00-12:00",
+      "matakuliah": "Cloud Computing",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "13:00-15:00",
+      "matakuliah": "Manajemen Proyek TI",
+      "ruang": "G.205",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "08:00-10:00",
+      "matakuliah": "Big Data Analytics",
+      "ruang": "Lab.3",
+      "dosen": "Dr. Dewi Lestari, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "09:00-10:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045008": [
+    {
+      "hari": "Senin",
+      "jam": "08:00-10:30",
+      "matakuliah": "Machine Learning",
+      "ruang": "G.301",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "10:00-12:00",
+      "matakuliah": "Cloud Computing",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "13:00-15:00",
+      "matakuliah": "Manajemen Proyek TI",
+      "ruang": "G.205",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "08:00-10:00",
+      "matakuliah": "Big Data Analytics",
+      "ruang": "Lab.3",
+      "dosen": "Dr. Dewi Lestari, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "09:00-10:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045009": [
+    {
+      "hari": "Senin",
+      "jam": "08:00-10:30",
+      "matakuliah": "Machine Learning",
+      "ruang": "G.301",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "10:00-12:00",
+      "matakuliah": "Cloud Computing",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "13:00-15:00",
+      "matakuliah": "Manajemen Proyek TI",
+      "ruang": "G.205",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "08:00-10:00",
+      "matakuliah": "Big Data Analytics",
+      "ruang": "Lab.3",
+      "dosen": "Dr. Dewi Lestari, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "09:00-10:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045010": [
+    {
+      "hari": "Senin",
+      "jam": "08:00-10:30",
+      "matakuliah": "Machine Learning",
+      "ruang": "G.301",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "10:00-12:00",
+      "matakuliah": "Cloud Computing",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "13:00-15:00",
+      "matakuliah": "Manajemen Proyek TI",
+      "ruang": "G.205",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "08:00-10:00",
+      "matakuliah": "Big Data Analytics",
+      "ruang": "Lab.3",
+      "dosen": "Dr. Dewi Lestari, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "09:00-10:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045011": [
+    {
+      "hari": "Senin",
+      "jam": "08:00-10:30",
+      "matakuliah": "Machine Learning",
+      "ruang": "G.301",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "10:00-12:00",
+      "matakuliah": "Cloud Computing",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "13:00-15:00",
+      "matakuliah": "Manajemen Proyek TI",
+      "ruang": "G.205",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "08:00-10:00",
+      "matakuliah": "Big Data Analytics",
+      "ruang": "Lab.3",
+      "dosen": "Dr. Dewi Lestari, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "09:00-10:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045012": [
+    {
+      "hari": "Senin",
+      "jam": "08:00-10:30",
+      "matakuliah": "Machine Learning",
+      "ruang": "G.301",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "10:00-12:00",
+      "matakuliah": "Cloud Computing",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "13:00-15:00",
+      "matakuliah": "Manajemen Proyek TI",
+      "ruang": "G.205",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "08:00-10:00",
+      "matakuliah": "Big Data Analytics",
+      "ruang": "Lab.3",
+      "dosen": "Dr. Dewi Lestari, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "09:00-10:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045013": [
+    {
+      "hari": "Senin",
+      "jam": "08:00-10:30",
+      "matakuliah": "Machine Learning",
+      "ruang": "G.301",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "10:00-12:00",
+      "matakuliah": "Cloud Computing",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "13:00-15:00",
+      "matakuliah": "Manajemen Proyek TI",
+      "ruang": "G.205",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "08:00-10:00",
+      "matakuliah": "Big Data Analytics",
+      "ruang": "Lab.3",
+      "dosen": "Dr. Dewi Lestari, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "09:00-10:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045014": [
+    {
+      "hari": "Senin",
+      "jam": "08:00-10:30",
+      "matakuliah": "Machine Learning",
+      "ruang": "G.301",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "10:00-12:00",
+      "matakuliah": "Cloud Computing",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "13:00-15:00",
+      "matakuliah": "Manajemen Proyek TI",
+      "ruang": "G.205",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "08:00-10:00",
+      "matakuliah": "Big Data Analytics",
+      "ruang": "Lab.3",
+      "dosen": "Dr. Dewi Lestari, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "09:00-10:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045015": [
+    {
+      "hari": "Senin",
+      "jam": "08:00-10:30",
+      "matakuliah": "Machine Learning",
+      "ruang": "G.301",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "10:00-12:00",
+      "matakuliah": "Cloud Computing",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "13:00-15:00",
+      "matakuliah": "Manajemen Proyek TI",
+      "ruang": "G.205",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "08:00-10:00",
+      "matakuliah": "Big Data Analytics",
+      "ruang": "Lab.3",
+      "dosen": "Dr. Dewi Lestari, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "09:00-10:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045016": [
+    {
+      "hari": "Senin",
+      "jam": "08:00-10:30",
+      "matakuliah": "Machine Learning",
+      "ruang": "G.301",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "10:00-12:00",
+      "matakuliah": "Cloud Computing",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "13:00-15:00",
+      "matakuliah": "Manajemen Proyek TI",
+      "ruang": "G.205",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "08:00-10:00",
+      "matakuliah": "Big Data Analytics",
+      "ruang": "Lab.3",
+      "dosen": "Dr. Dewi Lestari, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "09:00-10:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045017": [
+    {
+      "hari": "Senin",
+      "jam": "08:00-10:30",
+      "matakuliah": "Machine Learning",
+      "ruang": "G.301",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "10:00-12:00",
+      "matakuliah": "Cloud Computing",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "13:00-15:00",
+      "matakuliah": "Manajemen Proyek TI",
+      "ruang": "G.205",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "08:00-10:00",
+      "matakuliah": "Big Data Analytics",
+      "ruang": "Lab.3",
+      "dosen": "Dr. Dewi Lestari, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "09:00-10:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045018": [
+    {
+      "hari": "Senin",
+      "jam": "08:00-10:30",
+      "matakuliah": "Machine Learning",
+      "ruang": "G.301",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "10:00-12:00",
+      "matakuliah": "Cloud Computing",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "13:00-15:00",
+      "matakuliah": "Manajemen Proyek TI",
+      "ruang": "G.205",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "08:00-10:00",
+      "matakuliah": "Big Data Analytics",
+      "ruang": "Lab.3",
+      "dosen": "Dr. Dewi Lestari, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "09:00-10:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045019": [
+    {
+      "hari": "Senin",
+      "jam": "08:00-10:30",
+      "matakuliah": "Machine Learning",
+      "ruang": "G.301",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "10:00-12:00",
+      "matakuliah": "Cloud Computing",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "13:00-15:00",
+      "matakuliah": "Manajemen Proyek TI",
+      "ruang": "G.205",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "08:00-10:00",
+      "matakuliah": "Big Data Analytics",
+      "ruang": "Lab.3",
+      "dosen": "Dr. Dewi Lestari, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "09:00-10:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045020": [
+    {
+      "hari": "Senin",
+      "jam": "08:00-10:30",
+      "matakuliah": "Machine Learning",
+      "ruang": "G.301",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "10:00-12:00",
+      "matakuliah": "Cloud Computing",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "13:00-15:00",
+      "matakuliah": "Manajemen Proyek TI",
+      "ruang": "G.205",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "08:00-10:00",
+      "matakuliah": "Big Data Analytics",
+      "ruang": "Lab.3",
+      "dosen": "Dr. Dewi Lestari, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "09:00-10:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045021": [
+    {
+      "hari": "Senin",
+      "jam": "08:00-10:30",
+      "matakuliah": "Machine Learning",
+      "ruang": "G.301",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "10:00-12:00",
+      "matakuliah": "Cloud Computing",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "13:00-15:00",
+      "matakuliah": "Manajemen Proyek TI",
+      "ruang": "G.205",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "08:00-10:00",
+      "matakuliah": "Big Data Analytics",
+      "ruang": "Lab.3",
+      "dosen": "Dr. Dewi Lestari, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "09:00-10:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045022": [
+    {
+      "hari": "Senin",
+      "jam": "08:00-10:30",
+      "matakuliah": "Machine Learning",
+      "ruang": "G.301",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "10:00-12:00",
+      "matakuliah": "Cloud Computing",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "13:00-15:00",
+      "matakuliah": "Manajemen Proyek TI",
+      "ruang": "G.205",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "08:00-10:00",
+      "matakuliah": "Big Data Analytics",
+      "ruang": "Lab.3",
+      "dosen": "Dr. Dewi Lestari, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "09:00-10:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045023": [
+    {
+      "hari": "Senin",
+      "jam": "08:00-10:30",
+      "matakuliah": "Machine Learning",
+      "ruang": "G.301",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "10:00-12:00",
+      "matakuliah": "Cloud Computing",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "13:00-15:00",
+      "matakuliah": "Manajemen Proyek TI",
+      "ruang": "G.205",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "08:00-10:00",
+      "matakuliah": "Big Data Analytics",
+      "ruang": "Lab.3",
+      "dosen": "Dr. Dewi Lestari, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "09:00-10:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045024": [
+    {
+      "hari": "Senin",
+      "jam": "08:00-10:30",
+      "matakuliah": "Machine Learning",
+      "ruang": "G.301",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "10:00-12:00",
+      "matakuliah": "Cloud Computing",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "13:00-15:00",
+      "matakuliah": "Manajemen Proyek TI",
+      "ruang": "G.205",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "08:00-10:00",
+      "matakuliah": "Big Data Analytics",
+      "ruang": "Lab.3",
+      "dosen": "Dr. Dewi Lestari, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "09:00-10:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045025": [
+    {
+      "hari": "Senin",
+      "jam": "08:00-10:30",
+      "matakuliah": "Machine Learning",
+      "ruang": "G.301",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "10:00-12:00",
+      "matakuliah": "Cloud Computing",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "13:00-15:00",
+      "matakuliah": "Manajemen Proyek TI",
+      "ruang": "G.205",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "08:00-10:00",
+      "matakuliah": "Big Data Analytics",
+      "ruang": "Lab.3",
+      "dosen": "Dr. Dewi Lestari, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "09:00-10:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045026": [
+    {
+      "hari": "Senin",
+      "jam": "08:00-10:30",
+      "matakuliah": "Machine Learning",
+      "ruang": "G.301",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "10:00-12:00",
+      "matakuliah": "Cloud Computing",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "13:00-15:00",
+      "matakuliah": "Manajemen Proyek TI",
+      "ruang": "G.205",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "08:00-10:00",
+      "matakuliah": "Big Data Analytics",
+      "ruang": "Lab.3",
+      "dosen": "Dr. Dewi Lestari, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "09:00-10:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045027": [
+    {
+      "hari": "Senin",
+      "jam": "08:00-10:30",
+      "matakuliah": "Machine Learning",
+      "ruang": "G.301",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "10:00-12:00",
+      "matakuliah": "Cloud Computing",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "13:00-15:00",
+      "matakuliah": "Manajemen Proyek TI",
+      "ruang": "G.205",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "08:00-10:00",
+      "matakuliah": "Big Data Analytics",
+      "ruang": "Lab.3",
+      "dosen": "Dr. Dewi Lestari, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "09:00-10:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045028": [
+    {
+      "hari": "Senin",
+      "jam": "08:00-10:30",
+      "matakuliah": "Machine Learning",
+      "ruang": "G.301",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "10:00-12:00",
+      "matakuliah": "Cloud Computing",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "13:00-15:00",
+      "matakuliah": "Manajemen Proyek TI",
+      "ruang": "G.205",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "08:00-10:00",
+      "matakuliah": "Big Data Analytics",
+      "ruang": "Lab.3",
+      "dosen": "Dr. Dewi Lestari, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "09:00-10:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045029": [
+    {
+      "hari": "Senin",
+      "jam": "08:00-10:30",
+      "matakuliah": "Machine Learning",
+      "ruang": "G.301",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "10:00-12:00",
+      "matakuliah": "Cloud Computing",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "13:00-15:00",
+      "matakuliah": "Manajemen Proyek TI",
+      "ruang": "G.205",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "08:00-10:00",
+      "matakuliah": "Big Data Analytics",
+      "ruang": "Lab.3",
+      "dosen": "Dr. Dewi Lestari, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "09:00-10:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045030": [
+    {
+      "hari": "Senin",
+      "jam": "08:00-10:30",
+      "matakuliah": "Machine Learning",
+      "ruang": "G.301",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "10:00-12:00",
+      "matakuliah": "Cloud Computing",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "13:00-15:00",
+      "matakuliah": "Manajemen Proyek TI",
+      "ruang": "G.205",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "08:00-10:00",
+      "matakuliah": "Big Data Analytics",
+      "ruang": "Lab.3",
+      "dosen": "Dr. Dewi Lestari, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "09:00-10:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045031": [
+    {
+      "hari": "Senin",
+      "jam": "08:00-10:30",
+      "matakuliah": "Machine Learning",
+      "ruang": "G.301",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "10:00-12:00",
+      "matakuliah": "Cloud Computing",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "13:00-15:00",
+      "matakuliah": "Manajemen Proyek TI",
+      "ruang": "G.205",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "08:00-10:00",
+      "matakuliah": "Big Data Analytics",
+      "ruang": "Lab.3",
+      "dosen": "Dr. Dewi Lestari, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "09:00-10:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045032": [
+    {
+      "hari": "Senin",
+      "jam": "08:00-10:30",
+      "matakuliah": "Machine Learning",
+      "ruang": "G.301",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "10:00-12:00",
+      "matakuliah": "Cloud Computing",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "13:00-15:00",
+      "matakuliah": "Manajemen Proyek TI",
+      "ruang": "G.205",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "08:00-10:00",
+      "matakuliah": "Big Data Analytics",
+      "ruang": "Lab.3",
+      "dosen": "Dr. Dewi Lestari, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "09:00-10:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045033": [
+    {
+      "hari": "Senin",
+      "jam": "08:00-10:30",
+      "matakuliah": "Machine Learning",
+      "ruang": "G.301",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "10:00-12:00",
+      "matakuliah": "Cloud Computing",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "13:00-15:00",
+      "matakuliah": "Manajemen Proyek TI",
+      "ruang": "G.205",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "08:00-10:00",
+      "matakuliah": "Big Data Analytics",
+      "ruang": "Lab.3",
+      "dosen": "Dr. Dewi Lestari, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "09:00-10:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045034": [
+    {
+      "hari": "Senin",
+      "jam": "08:00-10:30",
+      "matakuliah": "Machine Learning",
+      "ruang": "G.301",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "10:00-12:00",
+      "matakuliah": "Cloud Computing",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "13:00-15:00",
+      "matakuliah": "Manajemen Proyek TI",
+      "ruang": "G.205",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "08:00-10:00",
+      "matakuliah": "Big Data Analytics",
+      "ruang": "Lab.3",
+      "dosen": "Dr. Dewi Lestari, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "09:00-10:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045035": [
+    {
+      "hari": "Senin",
+      "jam": "08:00-10:30",
+      "matakuliah": "Machine Learning",
+      "ruang": "G.301",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "10:00-12:00",
+      "matakuliah": "Cloud Computing",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "13:00-15:00",
+      "matakuliah": "Manajemen Proyek TI",
+      "ruang": "G.205",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "08:00-10:00",
+      "matakuliah": "Big Data Analytics",
+      "ruang": "Lab.3",
+      "dosen": "Dr. Dewi Lestari, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "09:00-10:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045036": [
+    {
+      "hari": "Senin",
+      "jam": "08:00-10:30",
+      "matakuliah": "Machine Learning",
+      "ruang": "G.301",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "10:00-12:00",
+      "matakuliah": "Cloud Computing",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "13:00-15:00",
+      "matakuliah": "Manajemen Proyek TI",
+      "ruang": "G.205",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "08:00-10:00",
+      "matakuliah": "Big Data Analytics",
+      "ruang": "Lab.3",
+      "dosen": "Dr. Dewi Lestari, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "09:00-10:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045037": [
+    {
+      "hari": "Senin",
+      "jam": "08:00-10:30",
+      "matakuliah": "Machine Learning",
+      "ruang": "G.301",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "10:00-12:00",
+      "matakuliah": "Cloud Computing",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "13:00-15:00",
+      "matakuliah": "Manajemen Proyek TI",
+      "ruang": "G.205",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "08:00-10:00",
+      "matakuliah": "Big Data Analytics",
+      "ruang": "Lab.3",
+      "dosen": "Dr. Dewi Lestari, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "09:00-10:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045038": [
+    {
+      "hari": "Senin",
+      "jam": "08:00-10:30",
+      "matakuliah": "Machine Learning",
+      "ruang": "G.301",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "10:00-12:00",
+      "matakuliah": "Cloud Computing",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "13:00-15:00",
+      "matakuliah": "Manajemen Proyek TI",
+      "ruang": "G.205",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "08:00-10:00",
+      "matakuliah": "Big Data Analytics",
+      "ruang": "Lab.3",
+      "dosen": "Dr. Dewi Lestari, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "09:00-10:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045039": [
+    {
+      "hari": "Senin",
+      "jam": "08:00-10:30",
+      "matakuliah": "Machine Learning",
+      "ruang": "G.301",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "10:00-12:00",
+      "matakuliah": "Cloud Computing",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "13:00-15:00",
+      "matakuliah": "Manajemen Proyek TI",
+      "ruang": "G.205",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "08:00-10:00",
+      "matakuliah": "Big Data Analytics",
+      "ruang": "Lab.3",
+      "dosen": "Dr. Dewi Lestari, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "09:00-10:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045040": [
+    {
+      "hari": "Senin",
+      "jam": "08:00-10:30",
+      "matakuliah": "Machine Learning",
+      "ruang": "G.301",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "10:00-12:00",
+      "matakuliah": "Cloud Computing",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "13:00-15:00",
+      "matakuliah": "Manajemen Proyek TI",
+      "ruang": "G.205",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "08:00-10:00",
+      "matakuliah": "Big Data Analytics",
+      "ruang": "Lab.3",
+      "dosen": "Dr. Dewi Lestari, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "09:00-10:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045041": [
+    {
+      "hari": "Senin",
+      "jam": "10:00-12:30",
+      "matakuliah": "Pemrograman Mobile",
+      "ruang": "Lab.1",
+      "dosen": "Dr. Andi Wijaya, M.Kom",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "08:00-10:00",
+      "matakuliah": "Kecerdasan Buatan",
+      "ruang": "G.302",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "10:00-12:00",
+      "matakuliah": "Sistem Informasi Manajemen",
+      "ruang": "G.204",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "13:00-15:00",
+      "matakuliah": "Pemrograman Web Lanjut",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "08:00-09:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045042": [
+    {
+      "hari": "Senin",
+      "jam": "10:00-12:30",
+      "matakuliah": "Pemrograman Mobile",
+      "ruang": "Lab.1",
+      "dosen": "Dr. Andi Wijaya, M.Kom",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "08:00-10:00",
+      "matakuliah": "Kecerdasan Buatan",
+      "ruang": "G.302",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "10:00-12:00",
+      "matakuliah": "Sistem Informasi Manajemen",
+      "ruang": "G.204",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "13:00-15:00",
+      "matakuliah": "Pemrograman Web Lanjut",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "08:00-09:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045043": [
+    {
+      "hari": "Senin",
+      "jam": "10:00-12:30",
+      "matakuliah": "Pemrograman Mobile",
+      "ruang": "Lab.1",
+      "dosen": "Dr. Andi Wijaya, M.Kom",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "08:00-10:00",
+      "matakuliah": "Kecerdasan Buatan",
+      "ruang": "G.302",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "10:00-12:00",
+      "matakuliah": "Sistem Informasi Manajemen",
+      "ruang": "G.204",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "13:00-15:00",
+      "matakuliah": "Pemrograman Web Lanjut",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "08:00-09:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045044": [
+    {
+      "hari": "Senin",
+      "jam": "10:00-12:30",
+      "matakuliah": "Pemrograman Mobile",
+      "ruang": "Lab.1",
+      "dosen": "Dr. Andi Wijaya, M.Kom",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "08:00-10:00",
+      "matakuliah": "Kecerdasan Buatan",
+      "ruang": "G.302",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "10:00-12:00",
+      "matakuliah": "Sistem Informasi Manajemen",
+      "ruang": "G.204",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "13:00-15:00",
+      "matakuliah": "Pemrograman Web Lanjut",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "08:00-09:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045045": [
+    {
+      "hari": "Senin",
+      "jam": "10:00-12:30",
+      "matakuliah": "Pemrograman Mobile",
+      "ruang": "Lab.1",
+      "dosen": "Dr. Andi Wijaya, M.Kom",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "08:00-10:00",
+      "matakuliah": "Kecerdasan Buatan",
+      "ruang": "G.302",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "10:00-12:00",
+      "matakuliah": "Sistem Informasi Manajemen",
+      "ruang": "G.204",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "13:00-15:00",
+      "matakuliah": "Pemrograman Web Lanjut",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "08:00-09:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045046": [
+    {
+      "hari": "Senin",
+      "jam": "10:00-12:30",
+      "matakuliah": "Pemrograman Mobile",
+      "ruang": "Lab.1",
+      "dosen": "Dr. Andi Wijaya, M.Kom",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "08:00-10:00",
+      "matakuliah": "Kecerdasan Buatan",
+      "ruang": "G.302",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "10:00-12:00",
+      "matakuliah": "Sistem Informasi Manajemen",
+      "ruang": "G.204",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "13:00-15:00",
+      "matakuliah": "Pemrograman Web Lanjut",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "08:00-09:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045047": [
+    {
+      "hari": "Senin",
+      "jam": "10:00-12:30",
+      "matakuliah": "Pemrograman Mobile",
+      "ruang": "Lab.1",
+      "dosen": "Dr. Andi Wijaya, M.Kom",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "08:00-10:00",
+      "matakuliah": "Kecerdasan Buatan",
+      "ruang": "G.302",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "10:00-12:00",
+      "matakuliah": "Sistem Informasi Manajemen",
+      "ruang": "G.204",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "13:00-15:00",
+      "matakuliah": "Pemrograman Web Lanjut",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "08:00-09:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045048": [
+    {
+      "hari": "Senin",
+      "jam": "10:00-12:30",
+      "matakuliah": "Pemrograman Mobile",
+      "ruang": "Lab.1",
+      "dosen": "Dr. Andi Wijaya, M.Kom",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "08:00-10:00",
+      "matakuliah": "Kecerdasan Buatan",
+      "ruang": "G.302",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "10:00-12:00",
+      "matakuliah": "Sistem Informasi Manajemen",
+      "ruang": "G.204",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "13:00-15:00",
+      "matakuliah": "Pemrograman Web Lanjut",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "08:00-09:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045049": [
+    {
+      "hari": "Senin",
+      "jam": "10:00-12:30",
+      "matakuliah": "Pemrograman Mobile",
+      "ruang": "Lab.1",
+      "dosen": "Dr. Andi Wijaya, M.Kom",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "08:00-10:00",
+      "matakuliah": "Kecerdasan Buatan",
+      "ruang": "G.302",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "10:00-12:00",
+      "matakuliah": "Sistem Informasi Manajemen",
+      "ruang": "G.204",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "13:00-15:00",
+      "matakuliah": "Pemrograman Web Lanjut",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "08:00-09:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045050": [
+    {
+      "hari": "Senin",
+      "jam": "10:00-12:30",
+      "matakuliah": "Pemrograman Mobile",
+      "ruang": "Lab.1",
+      "dosen": "Dr. Andi Wijaya, M.Kom",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "08:00-10:00",
+      "matakuliah": "Kecerdasan Buatan",
+      "ruang": "G.302",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "10:00-12:00",
+      "matakuliah": "Sistem Informasi Manajemen",
+      "ruang": "G.204",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "13:00-15:00",
+      "matakuliah": "Pemrograman Web Lanjut",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "08:00-09:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045051": [
+    {
+      "hari": "Senin",
+      "jam": "10:00-12:30",
+      "matakuliah": "Pemrograman Mobile",
+      "ruang": "Lab.1",
+      "dosen": "Dr. Andi Wijaya, M.Kom",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "08:00-10:00",
+      "matakuliah": "Kecerdasan Buatan",
+      "ruang": "G.302",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "10:00-12:00",
+      "matakuliah": "Sistem Informasi Manajemen",
+      "ruang": "G.204",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "13:00-15:00",
+      "matakuliah": "Pemrograman Web Lanjut",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "08:00-09:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045052": [
+    {
+      "hari": "Senin",
+      "jam": "10:00-12:30",
+      "matakuliah": "Pemrograman Mobile",
+      "ruang": "Lab.1",
+      "dosen": "Dr. Andi Wijaya, M.Kom",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "08:00-10:00",
+      "matakuliah": "Kecerdasan Buatan",
+      "ruang": "G.302",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "10:00-12:00",
+      "matakuliah": "Sistem Informasi Manajemen",
+      "ruang": "G.204",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "13:00-15:00",
+      "matakuliah": "Pemrograman Web Lanjut",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "08:00-09:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045053": [
+    {
+      "hari": "Senin",
+      "jam": "10:00-12:30",
+      "matakuliah": "Pemrograman Mobile",
+      "ruang": "Lab.1",
+      "dosen": "Dr. Andi Wijaya, M.Kom",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "08:00-10:00",
+      "matakuliah": "Kecerdasan Buatan",
+      "ruang": "G.302",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "10:00-12:00",
+      "matakuliah": "Sistem Informasi Manajemen",
+      "ruang": "G.204",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "13:00-15:00",
+      "matakuliah": "Pemrograman Web Lanjut",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "08:00-09:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045054": [
+    {
+      "hari": "Senin",
+      "jam": "10:00-12:30",
+      "matakuliah": "Pemrograman Mobile",
+      "ruang": "Lab.1",
+      "dosen": "Dr. Andi Wijaya, M.Kom",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "08:00-10:00",
+      "matakuliah": "Kecerdasan Buatan",
+      "ruang": "G.302",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "10:00-12:00",
+      "matakuliah": "Sistem Informasi Manajemen",
+      "ruang": "G.204",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "13:00-15:00",
+      "matakuliah": "Pemrograman Web Lanjut",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "08:00-09:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045055": [
+    {
+      "hari": "Senin",
+      "jam": "10:00-12:30",
+      "matakuliah": "Pemrograman Mobile",
+      "ruang": "Lab.1",
+      "dosen": "Dr. Andi Wijaya, M.Kom",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "08:00-10:00",
+      "matakuliah": "Kecerdasan Buatan",
+      "ruang": "G.302",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "10:00-12:00",
+      "matakuliah": "Sistem Informasi Manajemen",
+      "ruang": "G.204",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "13:00-15:00",
+      "matakuliah": "Pemrograman Web Lanjut",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "08:00-09:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045056": [
+    {
+      "hari": "Senin",
+      "jam": "10:00-12:30",
+      "matakuliah": "Pemrograman Mobile",
+      "ruang": "Lab.1",
+      "dosen": "Dr. Andi Wijaya, M.Kom",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "08:00-10:00",
+      "matakuliah": "Kecerdasan Buatan",
+      "ruang": "G.302",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "10:00-12:00",
+      "matakuliah": "Sistem Informasi Manajemen",
+      "ruang": "G.204",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "13:00-15:00",
+      "matakuliah": "Pemrograman Web Lanjut",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "08:00-09:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045057": [
+    {
+      "hari": "Senin",
+      "jam": "10:00-12:30",
+      "matakuliah": "Pemrograman Mobile",
+      "ruang": "Lab.1",
+      "dosen": "Dr. Andi Wijaya, M.Kom",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "08:00-10:00",
+      "matakuliah": "Kecerdasan Buatan",
+      "ruang": "G.302",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "10:00-12:00",
+      "matakuliah": "Sistem Informasi Manajemen",
+      "ruang": "G.204",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "13:00-15:00",
+      "matakuliah": "Pemrograman Web Lanjut",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "08:00-09:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045058": [
+    {
+      "hari": "Senin",
+      "jam": "10:00-12:30",
+      "matakuliah": "Pemrograman Mobile",
+      "ruang": "Lab.1",
+      "dosen": "Dr. Andi Wijaya, M.Kom",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "08:00-10:00",
+      "matakuliah": "Kecerdasan Buatan",
+      "ruang": "G.302",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "10:00-12:00",
+      "matakuliah": "Sistem Informasi Manajemen",
+      "ruang": "G.204",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "13:00-15:00",
+      "matakuliah": "Pemrograman Web Lanjut",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "08:00-09:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045059": [
+    {
+      "hari": "Senin",
+      "jam": "10:00-12:30",
+      "matakuliah": "Pemrograman Mobile",
+      "ruang": "Lab.1",
+      "dosen": "Dr. Andi Wijaya, M.Kom",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "08:00-10:00",
+      "matakuliah": "Kecerdasan Buatan",
+      "ruang": "G.302",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "10:00-12:00",
+      "matakuliah": "Sistem Informasi Manajemen",
+      "ruang": "G.204",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "13:00-15:00",
+      "matakuliah": "Pemrograman Web Lanjut",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "08:00-09:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045060": [
+    {
+      "hari": "Senin",
+      "jam": "10:00-12:30",
+      "matakuliah": "Pemrograman Mobile",
+      "ruang": "Lab.1",
+      "dosen": "Dr. Andi Wijaya, M.Kom",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "08:00-10:00",
+      "matakuliah": "Kecerdasan Buatan",
+      "ruang": "G.302",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "10:00-12:00",
+      "matakuliah": "Sistem Informasi Manajemen",
+      "ruang": "G.204",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "13:00-15:00",
+      "matakuliah": "Pemrograman Web Lanjut",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "08:00-09:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045061": [
+    {
+      "hari": "Senin",
+      "jam": "10:00-12:30",
+      "matakuliah": "Pemrograman Mobile",
+      "ruang": "Lab.1",
+      "dosen": "Dr. Andi Wijaya, M.Kom",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "08:00-10:00",
+      "matakuliah": "Kecerdasan Buatan",
+      "ruang": "G.302",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "10:00-12:00",
+      "matakuliah": "Sistem Informasi Manajemen",
+      "ruang": "G.204",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "13:00-15:00",
+      "matakuliah": "Pemrograman Web Lanjut",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "08:00-09:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045062": [
+    {
+      "hari": "Senin",
+      "jam": "10:00-12:30",
+      "matakuliah": "Pemrograman Mobile",
+      "ruang": "Lab.1",
+      "dosen": "Dr. Andi Wijaya, M.Kom",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "08:00-10:00",
+      "matakuliah": "Kecerdasan Buatan",
+      "ruang": "G.302",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "10:00-12:00",
+      "matakuliah": "Sistem Informasi Manajemen",
+      "ruang": "G.204",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "13:00-15:00",
+      "matakuliah": "Pemrograman Web Lanjut",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "08:00-09:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045063": [
+    {
+      "hari": "Senin",
+      "jam": "10:00-12:30",
+      "matakuliah": "Pemrograman Mobile",
+      "ruang": "Lab.1",
+      "dosen": "Dr. Andi Wijaya, M.Kom",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "08:00-10:00",
+      "matakuliah": "Kecerdasan Buatan",
+      "ruang": "G.302",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "10:00-12:00",
+      "matakuliah": "Sistem Informasi Manajemen",
+      "ruang": "G.204",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "13:00-15:00",
+      "matakuliah": "Pemrograman Web Lanjut",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "08:00-09:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045064": [
+    {
+      "hari": "Senin",
+      "jam": "10:00-12:30",
+      "matakuliah": "Pemrograman Mobile",
+      "ruang": "Lab.1",
+      "dosen": "Dr. Andi Wijaya, M.Kom",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "08:00-10:00",
+      "matakuliah": "Kecerdasan Buatan",
+      "ruang": "G.302",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "10:00-12:00",
+      "matakuliah": "Sistem Informasi Manajemen",
+      "ruang": "G.204",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "13:00-15:00",
+      "matakuliah": "Pemrograman Web Lanjut",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "08:00-09:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045065": [
+    {
+      "hari": "Senin",
+      "jam": "10:00-12:30",
+      "matakuliah": "Pemrograman Mobile",
+      "ruang": "Lab.1",
+      "dosen": "Dr. Andi Wijaya, M.Kom",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "08:00-10:00",
+      "matakuliah": "Kecerdasan Buatan",
+      "ruang": "G.302",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "10:00-12:00",
+      "matakuliah": "Sistem Informasi Manajemen",
+      "ruang": "G.204",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "13:00-15:00",
+      "matakuliah": "Pemrograman Web Lanjut",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "08:00-09:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045066": [
+    {
+      "hari": "Senin",
+      "jam": "10:00-12:30",
+      "matakuliah": "Pemrograman Mobile",
+      "ruang": "Lab.1",
+      "dosen": "Dr. Andi Wijaya, M.Kom",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "08:00-10:00",
+      "matakuliah": "Kecerdasan Buatan",
+      "ruang": "G.302",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "10:00-12:00",
+      "matakuliah": "Sistem Informasi Manajemen",
+      "ruang": "G.204",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "13:00-15:00",
+      "matakuliah": "Pemrograman Web Lanjut",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "08:00-09:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045067": [
+    {
+      "hari": "Senin",
+      "jam": "10:00-12:30",
+      "matakuliah": "Pemrograman Mobile",
+      "ruang": "Lab.1",
+      "dosen": "Dr. Andi Wijaya, M.Kom",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "08:00-10:00",
+      "matakuliah": "Kecerdasan Buatan",
+      "ruang": "G.302",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "10:00-12:00",
+      "matakuliah": "Sistem Informasi Manajemen",
+      "ruang": "G.204",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "13:00-15:00",
+      "matakuliah": "Pemrograman Web Lanjut",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "08:00-09:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045068": [
+    {
+      "hari": "Senin",
+      "jam": "10:00-12:30",
+      "matakuliah": "Pemrograman Mobile",
+      "ruang": "Lab.1",
+      "dosen": "Dr. Andi Wijaya, M.Kom",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "08:00-10:00",
+      "matakuliah": "Kecerdasan Buatan",
+      "ruang": "G.302",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "10:00-12:00",
+      "matakuliah": "Sistem Informasi Manajemen",
+      "ruang": "G.204",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "13:00-15:00",
+      "matakuliah": "Pemrograman Web Lanjut",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "08:00-09:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045069": [
+    {
+      "hari": "Senin",
+      "jam": "10:00-12:30",
+      "matakuliah": "Pemrograman Mobile",
+      "ruang": "Lab.1",
+      "dosen": "Dr. Andi Wijaya, M.Kom",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "08:00-10:00",
+      "matakuliah": "Kecerdasan Buatan",
+      "ruang": "G.302",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "10:00-12:00",
+      "matakuliah": "Sistem Informasi Manajemen",
+      "ruang": "G.204",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "13:00-15:00",
+      "matakuliah": "Pemrograman Web Lanjut",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "08:00-09:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045070": [
+    {
+      "hari": "Senin",
+      "jam": "10:00-12:30",
+      "matakuliah": "Pemrograman Mobile",
+      "ruang": "Lab.1",
+      "dosen": "Dr. Andi Wijaya, M.Kom",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "08:00-10:00",
+      "matakuliah": "Kecerdasan Buatan",
+      "ruang": "G.302",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "10:00-12:00",
+      "matakuliah": "Sistem Informasi Manajemen",
+      "ruang": "G.204",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "13:00-15:00",
+      "matakuliah": "Pemrograman Web Lanjut",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "08:00-09:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045071": [
+    {
+      "hari": "Senin",
+      "jam": "10:00-12:30",
+      "matakuliah": "Pemrograman Mobile",
+      "ruang": "Lab.1",
+      "dosen": "Dr. Andi Wijaya, M.Kom",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "08:00-10:00",
+      "matakuliah": "Kecerdasan Buatan",
+      "ruang": "G.302",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "10:00-12:00",
+      "matakuliah": "Sistem Informasi Manajemen",
+      "ruang": "G.204",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "13:00-15:00",
+      "matakuliah": "Pemrograman Web Lanjut",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "08:00-09:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045072": [
+    {
+      "hari": "Senin",
+      "jam": "10:00-12:30",
+      "matakuliah": "Pemrograman Mobile",
+      "ruang": "Lab.1",
+      "dosen": "Dr. Andi Wijaya, M.Kom",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "08:00-10:00",
+      "matakuliah": "Kecerdasan Buatan",
+      "ruang": "G.302",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "10:00-12:00",
+      "matakuliah": "Sistem Informasi Manajemen",
+      "ruang": "G.204",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "13:00-15:00",
+      "matakuliah": "Pemrograman Web Lanjut",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "08:00-09:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045073": [
+    {
+      "hari": "Senin",
+      "jam": "10:00-12:30",
+      "matakuliah": "Pemrograman Mobile",
+      "ruang": "Lab.1",
+      "dosen": "Dr. Andi Wijaya, M.Kom",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "08:00-10:00",
+      "matakuliah": "Kecerdasan Buatan",
+      "ruang": "G.302",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "10:00-12:00",
+      "matakuliah": "Sistem Informasi Manajemen",
+      "ruang": "G.204",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "13:00-15:00",
+      "matakuliah": "Pemrograman Web Lanjut",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "08:00-09:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045074": [
+    {
+      "hari": "Senin",
+      "jam": "10:00-12:30",
+      "matakuliah": "Pemrograman Mobile",
+      "ruang": "Lab.1",
+      "dosen": "Dr. Andi Wijaya, M.Kom",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "08:00-10:00",
+      "matakuliah": "Kecerdasan Buatan",
+      "ruang": "G.302",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "10:00-12:00",
+      "matakuliah": "Sistem Informasi Manajemen",
+      "ruang": "G.204",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "13:00-15:00",
+      "matakuliah": "Pemrograman Web Lanjut",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "08:00-09:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045075": [
+    {
+      "hari": "Senin",
+      "jam": "10:00-12:30",
+      "matakuliah": "Pemrograman Mobile",
+      "ruang": "Lab.1",
+      "dosen": "Dr. Andi Wijaya, M.Kom",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "08:00-10:00",
+      "matakuliah": "Kecerdasan Buatan",
+      "ruang": "G.302",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "10:00-12:00",
+      "matakuliah": "Sistem Informasi Manajemen",
+      "ruang": "G.204",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "13:00-15:00",
+      "matakuliah": "Pemrograman Web Lanjut",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "08:00-09:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ],
+  "2303045076": [
+    {
+      "hari": "Senin",
+      "jam": "10:00-12:30",
+      "matakuliah": "Pemrograman Mobile",
+      "ruang": "Lab.1",
+      "dosen": "Dr. Andi Wijaya, M.Kom",
+      "sks": 4
+    },
+    {
+      "hari": "Selasa",
+      "jam": "08:00-10:00",
+      "matakuliah": "Kecerdasan Buatan",
+      "ruang": "G.302",
+      "dosen": "Dr. Rini Setiawati, M.T",
+      "sks": 3
+    },
+    {
+      "hari": "Rabu",
+      "jam": "10:00-12:00",
+      "matakuliah": "Sistem Informasi Manajemen",
+      "ruang": "G.204",
+      "dosen": "Dr. Hendra Kusuma, M.M",
+      "sks": 3
+    },
+    {
+      "hari": "Kamis",
+      "jam": "13:00-15:00",
+      "matakuliah": "Pemrograman Web Lanjut",
+      "ruang": "Lab.2",
+      "dosen": "Ir. Budi Santoso, M.Kom",
+      "sks": 3
+    },
+    {
+      "hari": "Jumat",
+      "jam": "08:00-09:30",
+      "matakuliah": "Etika Profesi",
+      "ruang": "G.102",
+      "dosen": "Drs. Wahyu Hidayat, M.Pd",
+      "sks": 2
+    }
+  ]
+}

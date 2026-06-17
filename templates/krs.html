@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}KRS — SCI SIA{% endblock %}
+{% block page %}krs{% endblock %}
+{% block page_title %}Kartu Rencana Studi (KRS){% endblock %}
+{% block content %}
+<div class="grid-3 mb-4">
+  <div class="kpi-card"><div class="kpi-icon blue">📅</div><div><div class="kpi-label">Tahun Akademik</div><div class="kpi-value" style="font-size:14px;margin-top:2px" id="krs-tahun">—</div></div></div>
+  <div class="kpi-card"><div class="kpi-icon green">📚</div><div><div class="kpi-label">Total MK</div><div class="kpi-value" id="krs-total-mk">—</div><div class="kpi-sub"><span id="krs-total-sks">—</span> SKS</div></div></div>
+  <div class="kpi-card"><div class="kpi-icon amber">✅</div><div><div class="kpi-label">Status KRS</div><div style="margin-top:6px"><span class="badge" id="krs-status-badge">—</span></div><div class="kpi-sub" id="krs-tanggal">—</div></div></div>
+</div>
+<div class="alert alert-success">✅ KRS Anda telah disetujui oleh Dosen Pembimbing Akademik.</div>
+<div class="card">
+  <div class="card-header">
+    <div class="card-title">📋 Daftar Mata Kuliah yang Diambil</div>
+    <button class="btn btn-outline btn-sm" onclick="printPage()">🖨 Cetak KRS</button>
+  </div>
+  <div class="table-responsive">
+    <table>
+      <thead><tr><th>No</th><th>Kode</th><th>Mata Kuliah</th><th class="text-center">SKS</th><th>Hari</th><th>Jam</th><th>Ruang</th><th>Dosen</th></tr></thead>
+      <tbody id="krs-tbody"><tr><td colspan="8" class="text-center" style="padding:32px"><div class="spinner"></div></td></tr></tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}

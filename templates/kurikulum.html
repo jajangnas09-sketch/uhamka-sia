@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}Kurikulum — SCI SIA{% endblock %}
+{% block page %}kurikulum{% endblock %}
+{% block page_title %}Kurikulum Program Studi{% endblock %}
+{% block content %}
+<div class="card mb-4">
+  <div class="card-body">
+    <div style="display:flex;align-items:center;gap:20px;flex-wrap:wrap">
+      <div><div style="font-size:11px;color:var(--muted);margin-bottom:3px">PROGRAM STUDI</div><div style="font-size:16px;font-weight:800;color:var(--primary)" id="kur-prodi">—</div></div>
+      <div style="width:1px;height:40px;background:var(--border)"></div>
+      <div><div style="font-size:11px;color:var(--muted);margin-bottom:3px">TOTAL SKS</div><div style="font-size:16px;font-weight:800" id="kur-total-sks">—</div></div>
+      <div style="width:1px;height:40px;background:var(--border)"></div>
+      <div><div style="font-size:11px;color:var(--muted);margin-bottom:3px">JENJANG</div><div style="font-size:16px;font-weight:800">S1 / Sarjana</div></div>
+      <div style="width:1px;height:40px;background:var(--border)"></div>
+      <div><div style="font-size:11px;color:var(--muted);margin-bottom:3px">DURASI</div><div style="font-size:16px;font-weight:800">8 Semester</div></div>
+    </div>
+  </div>
+</div>
+<div id="kurikulum-groups"><div class="loading-state"><div class="spinner"></div></div></div>
+{% endblock %}

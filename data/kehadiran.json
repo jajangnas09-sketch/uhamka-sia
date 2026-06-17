@@ -1,0 +1,559 @@
+{
+  "2303045007": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":11,"izin":2,"alpha":1,"persen":78.6},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0}
+  ],
+  "2303045008": [
+    {"matakuliah":"Pemrograman Mobile","kode":"STI411","total_pertemuan":14,"hadir":13,"izin":0,"alpha":1,"persen":92.9},
+    {"matakuliah":"Kecerdasan Buatan","kode":"STI412","total_pertemuan":14,"hadir":10,"izin":2,"alpha":2,"persen":71.4},
+    {"matakuliah":"Sistem Informasi Manajemen","kode":"STI413","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0},
+    {"matakuliah":"Pemrograman Web Lanjut","kode":"STI414","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9}
+  ],
+  "2303045009": [
+    {"matakuliah":"Pemrograman Mobile","kode":"STI411","total_pertemuan":14,"hadir":13,"izin":0,"alpha":1,"persen":92.9},
+    {"matakuliah":"Kecerdasan Buatan","kode":"STI412","total_pertemuan":14,"hadir":10,"izin":2,"alpha":2,"persen":71.4},
+    {"matakuliah":"Sistem Informasi Manajemen","kode":"STI413","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0},
+    {"matakuliah":"Pemrograman Web Lanjut","kode":"STI414","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9}
+  ],
+  "2303045010": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":11,"izin":2,"alpha":1,"persen":78.6},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":13,"izin":0,"alpha":1,"persen":92.9},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0}
+  ],
+
+  "2303045011": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":13,"izin":0,"alpha":1,"persen":92.9},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":12,"izin":2,"alpha":0,"persen":85.7},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7}
+  ],
+
+  "2303045012": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":13,"izin":0,"alpha":1,"persen":92.9},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0}
+  ],
+
+  "2303045013": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":13,"izin":0,"alpha":1,"persen":92.9},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":12,"izin":2,"alpha":0,"persen":85.7},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9}
+  ],
+
+  "2303045014": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":11,"izin":1,"alpha":2,"persen":78.6},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":12,"izin":0,"alpha":2,"persen":85.7},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9}
+  ],
+
+  "2303045015": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0}
+  ],
+
+  "2303045016": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":11,"izin":2,"alpha":1,"persen":78.6},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":13,"izin":0,"alpha":1,"persen":92.9}
+  ],
+
+  "2303045017": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":8,"izin":1,"alpha":5,"persen":57.1},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":9,"izin":1,"alpha":4,"persen":64.3},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":10,"izin":0,"alpha":4,"persen":71.4},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":8,"izin":2,"alpha":4,"persen":57.1},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":9,"izin":1,"alpha":4,"persen":64.3}
+  ],
+
+  "2303045018": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0}
+  ],
+
+  "2303045019": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0}
+  ],
+  "2303045020": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":11,"izin":1,"alpha":2,"persen":78.6},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":13,"izin":0,"alpha":1,"persen":92.9},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":12,"izin":2,"alpha":0,"persen":85.7},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9}
+  ],
+   "2303045021": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":11,"izin":1,"alpha":2,"persen":78.6},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":11,"izin":2,"alpha":1,"persen":78.6},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":12,"izin":0,"alpha":2,"persen":85.7},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9}
+  ],
+
+  "2303045022": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0}
+  ],
+
+  "2303045023": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":11,"izin":2,"alpha":1,"persen":78.6},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":13,"izin":0,"alpha":1,"persen":92.9},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9}
+  ],
+
+  "2303045024": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":13,"izin":0,"alpha":1,"persen":92.9},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0}
+  ],
+
+  "2303045025": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":11,"izin":1,"alpha":2,"persen":78.6},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":12,"izin":0,"alpha":2,"persen":85.7},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":12,"izin":2,"alpha":0,"persen":85.7}
+  ],
+
+  "2303045026": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0}
+  ],
+
+  "2303045027": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":13,"izin":0,"alpha":1,"persen":92.9},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":12,"izin":2,"alpha":0,"persen":85.7},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7}
+  ],
+
+  "2303045028": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":11,"izin":2,"alpha":1,"persen":78.6},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":13,"izin":0,"alpha":1,"persen":92.9}
+  ],
+
+  "2303045029": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":11,"izin":1,"alpha":2,"persen":78.6},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":12,"izin":0,"alpha":2,"persen":85.7},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":11,"izin":2,"alpha":1,"persen":78.6},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9}
+  ],
+
+  "2303045030": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":13,"izin":0,"alpha":1,"persen":92.9},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9}
+  ],
+
+  "2303045031": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":8,"izin":1,"alpha":5,"persen":57.1},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":9,"izin":1,"alpha":4,"persen":64.3},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":10,"izin":0,"alpha":4,"persen":71.4},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":9,"izin":1,"alpha":4,"persen":64.3},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":8,"izin":2,"alpha":4,"persen":57.1}
+  ],
+
+  "2303045032": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":11,"izin":2,"alpha":1,"persen":78.6},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":13,"izin":0,"alpha":1,"persen":92.9},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9}
+  ],
+
+  "2303045033": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":13,"izin":0,"alpha":1,"persen":92.9}
+  ],
+
+  "2303045034": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":13,"izin":0,"alpha":1,"persen":92.9},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0}
+  ],
+
+  "2303045035": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":11,"izin":1,"alpha":2,"persen":78.6},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":11,"izin":2,"alpha":1,"persen":78.6},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":12,"izin":0,"alpha":2,"persen":85.7},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9}
+  ],
+
+  "2303045036": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":11,"izin":2,"alpha":1,"persen":78.6},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":13,"izin":0,"alpha":1,"persen":92.9},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":12,"izin":2,"alpha":0,"persen":85.7}
+  ],
+
+  "2303045037": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":9,"izin":1,"alpha":4,"persen":64.3},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":8,"izin":2,"alpha":4,"persen":57.1},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":10,"izin":0,"alpha":4,"persen":71.4},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":9,"izin":1,"alpha":4,"persen":64.3},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":8,"izin":1,"alpha":5,"persen":57.1}
+  ],
+
+  "2303045038": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":13,"izin":0,"alpha":1,"persen":92.9},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0}
+  ],
+
+  "2303045039": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":11,"izin":1,"alpha":2,"persen":78.6},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":13,"izin":0,"alpha":1,"persen":92.9},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":12,"izin":2,"alpha":0,"persen":85.7},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9}
+  ],
+
+  "2303045040": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":13,"izin":0,"alpha":1,"persen":92.9}
+  ],
+
+  "2303045041": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":11,"izin":1,"alpha":2,"persen":78.6},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":13,"izin":0,"alpha":1,"persen":92.9},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9}
+  ],
+
+  "2303045042": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":8,"izin":1,"alpha":5,"persen":57.1},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":9,"izin":1,"alpha":4,"persen":64.3},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":10,"izin":0,"alpha":4,"persen":71.4},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":8,"izin":2,"alpha":4,"persen":57.1},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":9,"izin":1,"alpha":4,"persen":64.3}
+  ],
+
+  "2303045043": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":13,"izin":0,"alpha":1,"persen":92.9},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":12,"izin":2,"alpha":0,"persen":85.7},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7}
+  ],
+
+  "2303045044": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0}
+  ],
+
+  "2303045045": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":11,"izin":2,"alpha":1,"persen":78.6},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":11,"izin":1,"alpha":2,"persen":78.6},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":12,"izin":2,"alpha":0,"persen":85.7},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9}
+  ],
+
+  "2303045046": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":13,"izin":0,"alpha":1,"persen":92.9},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9}
+  ],
+
+  "2303045047": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":11,"izin":2,"alpha":1,"persen":78.6},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":13,"izin":0,"alpha":1,"persen":92.9},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":12,"izin":2,"alpha":0,"persen":85.7}
+  ],
+
+  "2303045048": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":13,"izin":0,"alpha":1,"persen":92.9},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9}
+  ],
+
+  "2303045049": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":12,"izin":2,"alpha":0,"persen":85.7},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0}
+  ],
+
+  "2303045050": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":11,"izin":1,"alpha":2,"persen":78.6},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":11,"izin":2,"alpha":1,"persen":78.6},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":13,"izin":0,"alpha":1,"persen":92.9}
+  ],
+
+   "2303045051": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":13,"izin":0,"alpha":1,"persen":92.9},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":12,"izin":2,"alpha":0,"persen":85.7},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0}
+  ],
+
+  "2303045052": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":13,"izin":0,"alpha":1,"persen":92.9},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":12,"izin":2,"alpha":0,"persen":85.7}
+  ],
+
+  "2303045053": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0}
+  ],
+
+  "2303045054": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":11,"izin":2,"alpha":1,"persen":78.6},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":11,"izin":1,"alpha":2,"persen":78.6},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":12,"izin":2,"alpha":0,"persen":85.7},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9}
+  ],
+
+  "2303045055": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":13,"izin":0,"alpha":1,"persen":92.9}
+  ],
+
+  "2303045056": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":11,"izin":2,"alpha":1,"persen":78.6},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":13,"izin":0,"alpha":1,"persen":92.9},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":12,"izin":2,"alpha":0,"persen":85.7}
+  ],
+
+  "2303045057": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0}
+  ],
+
+  "2303045058": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":11,"izin":1,"alpha":2,"persen":78.6},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":13,"izin":0,"alpha":1,"persen":92.9},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":12,"izin":2,"alpha":0,"persen":85.7},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9}
+  ],
+
+  "2303045059": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":13,"izin":0,"alpha":1,"persen":92.9},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9}
+  ],
+
+  "2303045060": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":13,"izin":0,"alpha":1,"persen":92.9},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":12,"izin":2,"alpha":0,"persen":85.7},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7}
+  ],
+
+  "2303045061": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":13,"izin":0,"alpha":1,"persen":92.9},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":12,"izin":2,"alpha":0,"persen":85.7},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0}
+  ],
+
+  "2303045062": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":8,"izin":1,"alpha":5,"persen":57.1},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":9,"izin":1,"alpha":4,"persen":64.3},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":10,"izin":0,"alpha":4,"persen":71.4},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":8,"izin":2,"alpha":4,"persen":57.1},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":9,"izin":1,"alpha":4,"persen":64.3}
+  ],
+
+  "2303045063": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":13,"izin":0,"alpha":1,"persen":92.9},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":12,"izin":2,"alpha":0,"persen":85.7},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7}
+  ],
+
+  "2303045064": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0}
+  ],
+
+  "2303045065": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":11,"izin":2,"alpha":1,"persen":78.6},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":11,"izin":1,"alpha":2,"persen":78.6},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":12,"izin":2,"alpha":0,"persen":85.7},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9}
+  ],
+
+  "2303045066": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":13,"izin":0,"alpha":1,"persen":92.9},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9}
+  ],
+
+  "2303045067": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":11,"izin":2,"alpha":1,"persen":78.6},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":13,"izin":0,"alpha":1,"persen":92.9},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":12,"izin":2,"alpha":0,"persen":85.7}
+  ],
+
+  "2303045068": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0}
+  ],
+
+  "2303045069": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":11,"izin":1,"alpha":2,"persen":78.6},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":13,"izin":0,"alpha":1,"persen":92.9},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":12,"izin":2,"alpha":0,"persen":85.7},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9}
+  ],
+
+  "2303045070": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":13,"izin":0,"alpha":1,"persen":92.9},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9}
+  ],
+
+  "2303045071": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":13,"izin":0,"alpha":1,"persen":92.9},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":12,"izin":2,"alpha":0,"persen":85.7},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7}
+  ],
+
+  "2303045072": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0}
+  ],
+
+  "2303045073": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":11,"izin":1,"alpha":2,"persen":78.6},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":13,"izin":0,"alpha":1,"persen":92.9},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":12,"izin":2,"alpha":0,"persen":85.7},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9}
+  ],
+
+  "2303045074": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":13,"izin":0,"alpha":1,"persen":92.9},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9}
+  ],
+
+  "2303045075": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":11,"izin":2,"alpha":1,"persen":78.6},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":12,"izin":1,"alpha":1,"persen":85.7},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":13,"izin":0,"alpha":1,"persen":92.9},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":12,"izin":2,"alpha":0,"persen":85.7}
+  ],
+
+  "2303045076": [
+    {"matakuliah":"Machine Learning","kode":"STI401","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0},
+    {"matakuliah":"Cloud Computing","kode":"STI402","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Manajemen Proyek TI","kode":"STI403","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0},
+    {"matakuliah":"Big Data Analytics","kode":"STI404","total_pertemuan":14,"hadir":13,"izin":1,"alpha":0,"persen":92.9},
+    {"matakuliah":"Etika Profesi","kode":"STI405","total_pertemuan":14,"hadir":14,"izin":0,"alpha":0,"persen":100.0}
+  ]
+
+}
+
+ 

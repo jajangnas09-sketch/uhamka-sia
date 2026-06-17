@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}KHS — SCI SIA{% endblock %}
+{% block page %}khs{% endblock %}
+{% block page_title %}Kartu Hasil Studi (KHS){% endblock %}
+{% block content %}
+<div class="card mb-4">
+  <div class="card-body">
+    <div class="sem-tabs" id="sem-tabs"></div>
+    <div class="alert alert-info">📋 Klik semester untuk melihat detail nilai mata kuliah.</div>
+  </div>
+</div>
+<div class="grid-3 mb-4">
+  <div class="kpi-card"><div class="kpi-icon blue">📚</div><div><div class="kpi-label">SKS Ditempuh</div><div class="kpi-value" id="khs-sks-tempuh">—</div></div></div>
+  <div class="kpi-card"><div class="kpi-icon green">✅</div><div><div class="kpi-label">SKS Lulus</div><div class="kpi-value" id="khs-sks-lulus">—</div></div></div>
+  <div class="kpi-card"><div class="kpi-icon amber">⭐</div><div><div class="kpi-label">IP Semester</div><div class="kpi-value" id="khs-ip">—</div>
+    <div class="progress-wrap" style="margin-top:6px"><div class="progress-fill" id="khs-ip-bar" style="width:0%"></div></div>
+  </div></div>
+</div>
+<div class="card">
+  <div class="card-header">
+    <div class="card-title">📄 <span id="khs-sem-title">Detail Nilai</span></div>
+    <button class="btn btn-outline btn-sm" onclick="printPage()">🖨 Cetak</button>
+  </div>
+  <div class="table-responsive">
+    <table>
+      <thead><tr><th>No</th><th>Kode</th><th>Mata Kuliah</th><th class="text-center">SKS</th><th class="text-center">Nilai Angka</th><th class="text-center">Nilai Huruf</th><th class="text-center">Bobot</th><th class="text-center">Mutu</th></tr></thead>
+      <tbody id="khs-tbody"><tr><td colspan="8" class="text-center text-muted" style="padding:32px"><div class="spinner"></div></td></tr></tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}

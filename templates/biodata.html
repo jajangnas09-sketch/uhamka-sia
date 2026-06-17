@@ -1,0 +1,92 @@
+{% extends "base.html" %}
+{% block title %}Biodata — SCI SIA{% endblock %}
+{% block page %}biodata{% endblock %}
+{% block page_title %}Biodata Mahasiswa{% endblock %}
+{% block content %}
+<div class="grid-2" style="align-items:start">
+  <div>
+    <div class="card mb-4">
+      <div class="card-header"><div class="card-title">👤 Identitas Mahasiswa</div></div>
+      <div class="card-body">
+        <div class="form-row">
+          <div class="form-group"><label class="form-label">Nama Lengkap</label><input class="form-input" id="bio-nama" disabled></div>
+          <div class="form-group"><label class="form-label">NIM</label><input class="form-input" id="bio-nim" disabled></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label class="form-label">Angkatan</label><input class="form-input" id="bio-angkatan" disabled></div>
+          <div class="form-group"><label class="form-label">Jenjang</label><input class="form-input" id="bio-jenjang" disabled></div>
+        </div>
+        <div class="form-group"><label class="form-label">Program Studi</label><input class="form-input" id="bio-prodi" disabled></div>
+        <div class="form-group"><label class="form-label">Fakultas</label><input class="form-input" id="bio-fakultas" disabled></div>
+        <div class="form-group"><label class="form-label">Batas Masa Studi</label><input class="form-input" id="bio-batas_studi" disabled></div>
+        <div class="form-group"><label class="form-label">Dosen Pembimbing Akademik</label><input class="form-input" id="bio-dosen_pa" disabled></div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-header"><div class="card-title">📞 Kontak</div></div>
+      <div class="card-body">
+        <div class="form-group"><label class="form-label">Alamat</label><input class="form-input" id="bio-alamat" disabled></div>
+        <div class="form-row">
+          <div class="form-group"><label class="form-label">No. Telepon</label><input class="form-input" id="bio-telp" disabled></div>
+          <div class="form-group"><label class="form-label">Email</label><input class="form-input" id="bio-email" disabled></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div>
+    <div class="card mb-4">
+      <div class="card-body" style="text-align:center;padding:32px">
+        <div style="width:80px;height:80px;border-radius:50%;background:var(--accent);display:flex;align-items:center;justify-content:center;font-size:32px;font-weight:800;color:#fff;margin:0 auto 16px">Y</div>
+        <div style="font-size:16px;font-weight:800;color:var(--text)" id="bio-nama-display">—</div>
+        <div style="font-size:13px;color:var(--muted);margin:4px 0" id="bio-nim-display">—</div>
+        <span class="badge badge-primary" style="font-size:12px">Mahasiswa Aktif</span>
+        <div class="divider"></div>
+        <button class="btn btn-primary" style="width:100%;justify-content:center" onclick="openModal('pwd-modal')">
+          🔐 Ubah Password
+        </button>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-header"><div class="card-title">📊 Ringkasan Akademik</div></div>
+      <div class="card-body">
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <div style="display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid var(--border)">
+            <span style="font-size:13px;color:var(--muted)">Status</span>
+            <span class="badge badge-success">Aktif</span>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid var(--border)">
+            <span style="font-size:13px;color:var(--muted)">Semester</span>
+            <strong>4 (Genap)</strong>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid var(--border)">
+            <span style="font-size:13px;color:var(--muted)">IPK</span>
+            <strong class="nilai-A" id="bio-ipk-val">—</strong>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;padding:10px 0">
+            <span style="font-size:13px;color:var(--muted)">SKS Ditempuh</span>
+            <strong id="bio-sks-val">—</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script>
+async function initBiodata() {
+  const s = currentUser;
+  if (!s) return;
+  const fields = ['nama','nim','angkatan','prodi','fakultas','jenjang','batas_studi','dosen_pa','alamat','telp','email'];
+  fields.forEach(f => { const el = document.getElementById('bio-'+f); if(el) el.value = s[f]||''; });
+  setEl('bio-nama-display', s.nama);
+  setEl('bio-nim-display', s.nim);
+  setEl('bio-ipk-val', s.ipk);
+  setEl('bio-sks-val', (s.total_sks_lulus||s.sks_lulus) + ' SKS');
+  document.querySelectorAll('.user-avatar,.user-avatar-sm').forEach(el => {
+    el.textContent = s.nama.split(' ').map(w=>w[0]).slice(0,2).join('');
+  });
+}
+document.addEventListener('DOMContentLoaded', () => loadUser().then(initBiodata));
+</script>
+{% endblock %}

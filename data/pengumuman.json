@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "judul": "Pengisian KRS Semester Ganjil 2025/2026",
+    "tanggal": "2025-06-01",
+    "kategori": "Akademik",
+    "isi": "Pengisian KRS untuk semester ganjil 2025/2026 akan dibuka mulai tanggal 15 Juni 2025. Mahasiswa diwajibkan melunasi SPP sebelum pengisian KRS.",
+    "penting": true
+  },
+  {
+    "id": 2,
+    "judul": "Jadwal UAS Semester Genap 2024/2025",
+    "tanggal": "2025-05-28",
+    "kategori": "Ujian",
+    "isi": "Ujian Akhir Semester Genap 2024/2025 akan dilaksanakan pada 16-27 Juni 2025. Mahasiswa wajib hadir minimal 75% untuk bisa mengikuti UAS.",
+    "penting": true
+  },
+  {
+    "id": 3,
+    "judul": "Seminar Nasional Teknologi Informasi 2025",
+    "tanggal": "2025-05-20",
+    "kategori": "Kegiatan",
+    "isi": "Fakultas Teknik UHAMKA menyelenggarakan Seminar Nasional Teknologi Informasi 2025 dengan tema AI & Digital Transformation pada 10 Juli 2025.",
+    "penting": false
+  },
+  {
+    "id": 4,
+    "judul": "Batas Akhir Pembayaran SPP",
+    "tanggal": "2025-05-15",
+    "kategori": "Keuangan",
+    "isi": "Batas akhir pembayaran SPP semester genap 2024/2025 adalah tanggal 30 Juni 2025. Mahasiswa yang terlambat membayar akan dikenakan denda.",
+    "penting": true
+  },
+  {
+    "id": 5,
+    "judul": "Pendaftaran Beasiswa Prestasi",
+    "tanggal": "2025-05-10",
+    "kategori": "Beasiswa",
+    "isi": "Dibuka pendaftaran beasiswa prestasi akademik untuk mahasiswa dengan IPK ≥ 3.50. Pendaftaran dibuka hingga 20 Juni 2025.",
+    "penting": false
+  }
+]

@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+{% block title %}Jadwal Kuliah — SCI SIA{% endblock %}
+{% block page %}jadwal{% endblock %}
+{% block page_title %}Jadwal Kuliah{% endblock %}
+{% block content %}
+<div class="card mb-4">
+  <div class="card-header">
+    <div class="card-title">🗓 Jadwal Kuliah Semester Ini</div>
+    <button class="btn btn-outline btn-sm" onclick="printPage()">🖨 Cetak Jadwal</button>
+  </div>
+  <div class="card-body">
+    <div class="alert alert-info" style="margin-bottom:16px">📌 Jadwal berlaku untuk Semester Genap 2024/2025</div>
+    <div class="schedule-grid" id="jadwal-grid">
+      <div class="loading-state" style="grid-column:1/-1"><div class="spinner"></div></div>
+    </div>
+  </div>
+</div>
+<div class="card">
+  <div class="card-header"><div class="card-title">📋 Jadwal dalam Tabel</div></div>
+  <div class="table-responsive" id="jadwal-table-wrap">
+    <table>
+      <thead><tr><th>Hari</th><th>Jam</th><th>Mata Kuliah</th><th class="text-center">SKS</th><th>Ruang</th><th>Dosen</th></tr></thead>
+      <tbody id="jadwal-tbody"><tr><td colspan="6" class="text-center" style="padding:24px"><div class="spinner"></div></td></tr></tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script>
+async function initJadwal() {
+  const data = await apiFetch('/api/jadwal');
+  if (!data) return;
+  const days = ['Senin','Selasa','Rabu','Kamis','Jumat'];
+  const grouped = {};
+  days.forEach(d => grouped[d] = []);
+  data.forEach(j => { if (grouped[j.hari]) grouped[j.hari].push(j); });
+  const el = document.getElementById('jadwal-grid');
+  if (el) el.innerHTML = days.map(day => `
+    <div class="schedule-day">
+      <div class="schedule-day-header">${day}</div>
+      ${grouped[day].length ? grouped[day].map(j => `
+        <div class="schedule-item">
+          <div class="schedule-time">⏰ ${j.jam}</div>
+          <div class="schedule-mk">${j.matakuliah}</div>
+          <div class="schedule-meta">
+            <div>📍 ${j.ruang}</div>
+            <div>👤 ${j.dosen}</div>
+            <div style="margin-top:4px"><span class="badge badge-primary" style="font-size:10px">${j.sks} SKS</span></div>
+          </div>
+        </div>`).join('') : '<div class="empty-day">Tidak ada kuliah</div>'}
+    </div>`).join('');
+  const tbody = document.getElementById('jadwal-tbody');
+  if (tbody) tbody.innerHTML = data.map(j => `
+    <tr>
+      <td><strong>${j.hari}</strong></td>
+      <td>${j.jam}</td>
+      <td>${j.matakuliah}</td>
+      <td class="text-center"><span class="badge badge-primary">${j.sks} SKS</span></td>
+      <td>${j.ruang}</td>
+      <td class="text-muted" style="font-size:12px">${j.dosen}</td>
+    </tr>`).join('');
+}
+document.addEventListener('DOMContentLoaded', () => loadUser().then(initJadwal));
+</script>
+{% endblock %}

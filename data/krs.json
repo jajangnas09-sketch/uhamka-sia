@@ -1,0 +1,980 @@
+{
+  "2303045007": {
+    "tahun_akademik": "2024/2025 Genap",
+    "semester": 4,
+    "status": "Disetujui",
+    "tanggal_pengisian": "2025-02-10",
+    "matakuliah": [
+      {"kode":"STI401","nama":"Machine Learning","sks":4,"hari":"Senin","jam":"08:00-10:30","ruang":"G.301","dosen":"Dr. Rini Setiawati, M.T"},
+      {"kode":"STI402","nama":"Cloud Computing","sks":3,"hari":"Selasa","jam":"10:00-12:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+      {"kode":"STI403","nama":"Manajemen Proyek TI","sks":3,"hari":"Rabu","jam":"13:00-15:00","ruang":"G.205","dosen":"Dr. Hendra Kusuma, M.M"},
+      {"kode":"STI404","nama":"Big Data Analytics","sks":3,"hari":"Kamis","jam":"08:00-10:00","ruang":"Lab.3","dosen":"Dr. Dewi Lestari, M.T"},
+      {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"09:00-10:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+    ]
+  },
+  "2303045008": {
+    "tahun_akademik": "2024/2025 Genap",
+    "semester": 4,
+    "status": "Disetujui",
+    "tanggal_pengisian": "2025-02-11",
+    "matakuliah": [
+      {"kode":"STI411","nama":"Pemrograman Mobile","sks":4,"hari":"Senin","jam":"10:00-12:30","ruang":"Lab.1","dosen":"Dr. Andi Wijaya, M.Kom"},
+      {"kode":"STI412","nama":"Kecerdasan Buatan","sks":3,"hari":"Selasa","jam":"08:00-10:00","ruang":"G.302","dosen":"Dr. Rini Setiawati, M.T"},
+      {"kode":"STI413","nama":"Sistem Informasi Manajemen","sks":3,"hari":"Rabu","jam":"10:00-12:00","ruang":"G.204","dosen":"Dr. Hendra Kusuma, M.M"},
+      {"kode":"STI414","nama":"Pemrograman Web Lanjut","sks":3,"hari":"Kamis","jam":"13:00-15:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+      {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"08:00-09:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+    ]
+  }
+  ,
+"2303045009": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI401","nama":"Machine Learning","sks":4,"hari":"Senin","jam":"08:00-10:30","ruang":"G.301","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI402","nama":"Cloud Computing","sks":3,"hari":"Selasa","jam":"10:00-12:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI403","nama":"Manajemen Proyek TI","sks":3,"hari":"Rabu","jam":"13:00-15:00","ruang":"G.205","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI404","nama":"Big Data Analytics","sks":3,"hari":"Kamis","jam":"08:00-10:00","ruang":"Lab.3","dosen":"Dr. Dewi Lestari, M.T"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"09:00-10:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+},
+
+"2303045010": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI411","nama":"Pemrograman Mobile","sks":4,"hari":"Senin","jam":"10:00-12:30","ruang":"Lab.1","dosen":"Dr. Andi Wijaya, M.Kom"},
+    {"kode":"STI412","nama":"Kecerdasan Buatan","sks":3,"hari":"Selasa","jam":"08:00-10:00","ruang":"G.302","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI413","nama":"Sistem Informasi Manajemen","sks":3,"hari":"Rabu","jam":"10:00-12:00","ruang":"G.204","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI414","nama":"Pemrograman Web Lanjut","sks":3,"hari":"Kamis","jam":"13:00-15:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"08:00-09:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+}
+,
+"23030450011": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI401","nama":"Machine Learning","sks":4,"hari":"Senin","jam":"08:00-10:30","ruang":"G.301","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI402","nama":"Cloud Computing","sks":3,"hari":"Selasa","jam":"10:00-12:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI403","nama":"Manajemen Proyek TI","sks":3,"hari":"Rabu","jam":"13:00-15:00","ruang":"G.205","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI404","nama":"Big Data Analytics","sks":3,"hari":"Kamis","jam":"08:00-10:00","ruang":"Lab.3","dosen":"Dr. Dewi Lestari, M.T"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"09:00-10:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+},
+
+"2303045012": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI411","nama":"Pemrograman Mobile","sks":4,"hari":"Senin","jam":"10:00-12:30","ruang":"Lab.1","dosen":"Dr. Andi Wijaya, M.Kom"},
+    {"kode":"STI412","nama":"Kecerdasan Buatan","sks":3,"hari":"Selasa","jam":"08:00-10:00","ruang":"G.302","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI413","nama":"Sistem Informasi Manajemen","sks":3,"hari":"Rabu","jam":"10:00-12:00","ruang":"G.204","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI414","nama":"Pemrograman Web Lanjut","sks":3,"hari":"Kamis","jam":"13:00-15:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"08:00-09:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+}
+,
+"23030450013": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI401","nama":"Machine Learning","sks":4,"hari":"Senin","jam":"08:00-10:30","ruang":"G.301","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI402","nama":"Cloud Computing","sks":3,"hari":"Selasa","jam":"10:00-12:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI403","nama":"Manajemen Proyek TI","sks":3,"hari":"Rabu","jam":"13:00-15:00","ruang":"G.205","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI404","nama":"Big Data Analytics","sks":3,"hari":"Kamis","jam":"08:00-10:00","ruang":"Lab.3","dosen":"Dr. Dewi Lestari, M.T"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"09:00-10:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+},
+
+"2303045014": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI411","nama":"Pemrograman Mobile","sks":4,"hari":"Senin","jam":"10:00-12:30","ruang":"Lab.1","dosen":"Dr. Andi Wijaya, M.Kom"},
+    {"kode":"STI412","nama":"Kecerdasan Buatan","sks":3,"hari":"Selasa","jam":"08:00-10:00","ruang":"G.302","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI413","nama":"Sistem Informasi Manajemen","sks":3,"hari":"Rabu","jam":"10:00-12:00","ruang":"G.204","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI414","nama":"Pemrograman Web Lanjut","sks":3,"hari":"Kamis","jam":"13:00-15:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"08:00-09:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+}
+,
+"2303045015": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI401","nama":"Machine Learning","sks":4,"hari":"Senin","jam":"08:00-10:30","ruang":"G.301","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI402","nama":"Cloud Computing","sks":3,"hari":"Selasa","jam":"10:00-12:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI403","nama":"Manajemen Proyek TI","sks":3,"hari":"Rabu","jam":"13:00-15:00","ruang":"G.205","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI404","nama":"Big Data Analytics","sks":3,"hari":"Kamis","jam":"08:00-10:00","ruang":"Lab.3","dosen":"Dr. Dewi Lestari, M.T"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"09:00-10:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+},
+
+"2303045016": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI411","nama":"Pemrograman Mobile","sks":4,"hari":"Senin","jam":"10:00-12:30","ruang":"Lab.1","dosen":"Dr. Andi Wijaya, M.Kom"},
+    {"kode":"STI412","nama":"Kecerdasan Buatan","sks":3,"hari":"Selasa","jam":"08:00-10:00","ruang":"G.302","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI413","nama":"Sistem Informasi Manajemen","sks":3,"hari":"Rabu","jam":"10:00-12:00","ruang":"G.204","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI414","nama":"Pemrograman Web Lanjut","sks":3,"hari":"Kamis","jam":"13:00-15:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"08:00-09:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+}
+,
+"2303045017": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI401","nama":"Machine Learning","sks":4,"hari":"Senin","jam":"08:00-10:30","ruang":"G.301","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI402","nama":"Cloud Computing","sks":3,"hari":"Selasa","jam":"10:00-12:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI403","nama":"Manajemen Proyek TI","sks":3,"hari":"Rabu","jam":"13:00-15:00","ruang":"G.205","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI404","nama":"Big Data Analytics","sks":3,"hari":"Kamis","jam":"08:00-10:00","ruang":"Lab.3","dosen":"Dr. Dewi Lestari, M.T"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"09:00-10:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+},
+
+"2303045018": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI411","nama":"Pemrograman Mobile","sks":4,"hari":"Senin","jam":"10:00-12:30","ruang":"Lab.1","dosen":"Dr. Andi Wijaya, M.Kom"},
+    {"kode":"STI412","nama":"Kecerdasan Buatan","sks":3,"hari":"Selasa","jam":"08:00-10:00","ruang":"G.302","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI413","nama":"Sistem Informasi Manajemen","sks":3,"hari":"Rabu","jam":"10:00-12:00","ruang":"G.204","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI414","nama":"Pemrograman Web Lanjut","sks":3,"hari":"Kamis","jam":"13:00-15:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"08:00-09:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+}
+,
+"2303045019": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI401","nama":"Machine Learning","sks":4,"hari":"Senin","jam":"08:00-10:30","ruang":"G.301","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI402","nama":"Cloud Computing","sks":3,"hari":"Selasa","jam":"10:00-12:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI403","nama":"Manajemen Proyek TI","sks":3,"hari":"Rabu","jam":"13:00-15:00","ruang":"G.205","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI404","nama":"Big Data Analytics","sks":3,"hari":"Kamis","jam":"08:00-10:00","ruang":"Lab.3","dosen":"Dr. Dewi Lestari, M.T"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"09:00-10:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+},
+
+"2303045020": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI411","nama":"Pemrograman Mobile","sks":4,"hari":"Senin","jam":"10:00-12:30","ruang":"Lab.1","dosen":"Dr. Andi Wijaya, M.Kom"},
+    {"kode":"STI412","nama":"Kecerdasan Buatan","sks":3,"hari":"Selasa","jam":"08:00-10:00","ruang":"G.302","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI413","nama":"Sistem Informasi Manajemen","sks":3,"hari":"Rabu","jam":"10:00-12:00","ruang":"G.204","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI414","nama":"Pemrograman Web Lanjut","sks":3,"hari":"Kamis","jam":"13:00-15:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"08:00-09:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+}
+,
+"2303045021": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI401","nama":"Machine Learning","sks":4,"hari":"Senin","jam":"08:00-10:30","ruang":"G.301","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI402","nama":"Cloud Computing","sks":3,"hari":"Selasa","jam":"10:00-12:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI403","nama":"Manajemen Proyek TI","sks":3,"hari":"Rabu","jam":"13:00-15:00","ruang":"G.205","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI404","nama":"Big Data Analytics","sks":3,"hari":"Kamis","jam":"08:00-10:00","ruang":"Lab.3","dosen":"Dr. Dewi Lestari, M.T"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"09:00-10:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+},
+
+"2303045022": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI411","nama":"Pemrograman Mobile","sks":4,"hari":"Senin","jam":"10:00-12:30","ruang":"Lab.1","dosen":"Dr. Andi Wijaya, M.Kom"},
+    {"kode":"STI412","nama":"Kecerdasan Buatan","sks":3,"hari":"Selasa","jam":"08:00-10:00","ruang":"G.302","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI413","nama":"Sistem Informasi Manajemen","sks":3,"hari":"Rabu","jam":"10:00-12:00","ruang":"G.204","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI414","nama":"Pemrograman Web Lanjut","sks":3,"hari":"Kamis","jam":"13:00-15:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"08:00-09:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+}
+,
+"2303045023": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI401","nama":"Machine Learning","sks":4,"hari":"Senin","jam":"08:00-10:30","ruang":"G.301","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI402","nama":"Cloud Computing","sks":3,"hari":"Selasa","jam":"10:00-12:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI403","nama":"Manajemen Proyek TI","sks":3,"hari":"Rabu","jam":"13:00-15:00","ruang":"G.205","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI404","nama":"Big Data Analytics","sks":3,"hari":"Kamis","jam":"08:00-10:00","ruang":"Lab.3","dosen":"Dr. Dewi Lestari, M.T"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"09:00-10:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+},
+
+"2303045024": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI411","nama":"Pemrograman Mobile","sks":4,"hari":"Senin","jam":"10:00-12:30","ruang":"Lab.1","dosen":"Dr. Andi Wijaya, M.Kom"},
+    {"kode":"STI412","nama":"Kecerdasan Buatan","sks":3,"hari":"Selasa","jam":"08:00-10:00","ruang":"G.302","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI413","nama":"Sistem Informasi Manajemen","sks":3,"hari":"Rabu","jam":"10:00-12:00","ruang":"G.204","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI414","nama":"Pemrograman Web Lanjut","sks":3,"hari":"Kamis","jam":"13:00-15:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"08:00-09:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+}
+,
+"2303045025": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI401","nama":"Machine Learning","sks":4,"hari":"Senin","jam":"08:00-10:30","ruang":"G.301","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI402","nama":"Cloud Computing","sks":3,"hari":"Selasa","jam":"10:00-12:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI403","nama":"Manajemen Proyek TI","sks":3,"hari":"Rabu","jam":"13:00-15:00","ruang":"G.205","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI404","nama":"Big Data Analytics","sks":3,"hari":"Kamis","jam":"08:00-10:00","ruang":"Lab.3","dosen":"Dr. Dewi Lestari, M.T"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"09:00-10:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+},
+
+"2303045026": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI411","nama":"Pemrograman Mobile","sks":4,"hari":"Senin","jam":"10:00-12:30","ruang":"Lab.1","dosen":"Dr. Andi Wijaya, M.Kom"},
+    {"kode":"STI412","nama":"Kecerdasan Buatan","sks":3,"hari":"Selasa","jam":"08:00-10:00","ruang":"G.302","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI413","nama":"Sistem Informasi Manajemen","sks":3,"hari":"Rabu","jam":"10:00-12:00","ruang":"G.204","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI414","nama":"Pemrograman Web Lanjut","sks":3,"hari":"Kamis","jam":"13:00-15:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"08:00-09:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+}
+,
+"2303045027": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI401","nama":"Machine Learning","sks":4,"hari":"Senin","jam":"08:00-10:30","ruang":"G.301","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI402","nama":"Cloud Computing","sks":3,"hari":"Selasa","jam":"10:00-12:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI403","nama":"Manajemen Proyek TI","sks":3,"hari":"Rabu","jam":"13:00-15:00","ruang":"G.205","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI404","nama":"Big Data Analytics","sks":3,"hari":"Kamis","jam":"08:00-10:00","ruang":"Lab.3","dosen":"Dr. Dewi Lestari, M.T"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"09:00-10:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+},
+
+"2303045028": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI411","nama":"Pemrograman Mobile","sks":4,"hari":"Senin","jam":"10:00-12:30","ruang":"Lab.1","dosen":"Dr. Andi Wijaya, M.Kom"},
+    {"kode":"STI412","nama":"Kecerdasan Buatan","sks":3,"hari":"Selasa","jam":"08:00-10:00","ruang":"G.302","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI413","nama":"Sistem Informasi Manajemen","sks":3,"hari":"Rabu","jam":"10:00-12:00","ruang":"G.204","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI414","nama":"Pemrograman Web Lanjut","sks":3,"hari":"Kamis","jam":"13:00-15:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"08:00-09:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+}
+,
+"2303045029": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI401","nama":"Machine Learning","sks":4,"hari":"Senin","jam":"08:00-10:30","ruang":"G.301","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI402","nama":"Cloud Computing","sks":3,"hari":"Selasa","jam":"10:00-12:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI403","nama":"Manajemen Proyek TI","sks":3,"hari":"Rabu","jam":"13:00-15:00","ruang":"G.205","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI404","nama":"Big Data Analytics","sks":3,"hari":"Kamis","jam":"08:00-10:00","ruang":"Lab.3","dosen":"Dr. Dewi Lestari, M.T"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"09:00-10:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+},
+
+"2303045030": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI411","nama":"Pemrograman Mobile","sks":4,"hari":"Senin","jam":"10:00-12:30","ruang":"Lab.1","dosen":"Dr. Andi Wijaya, M.Kom"},
+    {"kode":"STI412","nama":"Kecerdasan Buatan","sks":3,"hari":"Selasa","jam":"08:00-10:00","ruang":"G.302","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI413","nama":"Sistem Informasi Manajemen","sks":3,"hari":"Rabu","jam":"10:00-12:00","ruang":"G.204","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI414","nama":"Pemrograman Web Lanjut","sks":3,"hari":"Kamis","jam":"13:00-15:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"08:00-09:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+}
+,
+"2303045031": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI401","nama":"Machine Learning","sks":4,"hari":"Senin","jam":"08:00-10:30","ruang":"G.301","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI402","nama":"Cloud Computing","sks":3,"hari":"Selasa","jam":"10:00-12:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI403","nama":"Manajemen Proyek TI","sks":3,"hari":"Rabu","jam":"13:00-15:00","ruang":"G.205","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI404","nama":"Big Data Analytics","sks":3,"hari":"Kamis","jam":"08:00-10:00","ruang":"Lab.3","dosen":"Dr. Dewi Lestari, M.T"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"09:00-10:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+},
+
+"2303045032": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI411","nama":"Pemrograman Mobile","sks":4,"hari":"Senin","jam":"10:00-12:30","ruang":"Lab.1","dosen":"Dr. Andi Wijaya, M.Kom"},
+    {"kode":"STI412","nama":"Kecerdasan Buatan","sks":3,"hari":"Selasa","jam":"08:00-10:00","ruang":"G.302","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI413","nama":"Sistem Informasi Manajemen","sks":3,"hari":"Rabu","jam":"10:00-12:00","ruang":"G.204","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI414","nama":"Pemrograman Web Lanjut","sks":3,"hari":"Kamis","jam":"13:00-15:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"08:00-09:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+}
+,
+"2303045033": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI401","nama":"Machine Learning","sks":4,"hari":"Senin","jam":"08:00-10:30","ruang":"G.301","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI402","nama":"Cloud Computing","sks":3,"hari":"Selasa","jam":"10:00-12:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI403","nama":"Manajemen Proyek TI","sks":3,"hari":"Rabu","jam":"13:00-15:00","ruang":"G.205","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI404","nama":"Big Data Analytics","sks":3,"hari":"Kamis","jam":"08:00-10:00","ruang":"Lab.3","dosen":"Dr. Dewi Lestari, M.T"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"09:00-10:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+},
+
+"2303045034": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI411","nama":"Pemrograman Mobile","sks":4,"hari":"Senin","jam":"10:00-12:30","ruang":"Lab.1","dosen":"Dr. Andi Wijaya, M.Kom"},
+    {"kode":"STI412","nama":"Kecerdasan Buatan","sks":3,"hari":"Selasa","jam":"08:00-10:00","ruang":"G.302","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI413","nama":"Sistem Informasi Manajemen","sks":3,"hari":"Rabu","jam":"10:00-12:00","ruang":"G.204","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI414","nama":"Pemrograman Web Lanjut","sks":3,"hari":"Kamis","jam":"13:00-15:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"08:00-09:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+}
+,
+"2303045035": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI401","nama":"Machine Learning","sks":4,"hari":"Senin","jam":"08:00-10:30","ruang":"G.301","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI402","nama":"Cloud Computing","sks":3,"hari":"Selasa","jam":"10:00-12:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI403","nama":"Manajemen Proyek TI","sks":3,"hari":"Rabu","jam":"13:00-15:00","ruang":"G.205","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI404","nama":"Big Data Analytics","sks":3,"hari":"Kamis","jam":"08:00-10:00","ruang":"Lab.3","dosen":"Dr. Dewi Lestari, M.T"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"09:00-10:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+},
+
+"2303045036": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI411","nama":"Pemrograman Mobile","sks":4,"hari":"Senin","jam":"10:00-12:30","ruang":"Lab.1","dosen":"Dr. Andi Wijaya, M.Kom"},
+    {"kode":"STI412","nama":"Kecerdasan Buatan","sks":3,"hari":"Selasa","jam":"08:00-10:00","ruang":"G.302","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI413","nama":"Sistem Informasi Manajemen","sks":3,"hari":"Rabu","jam":"10:00-12:00","ruang":"G.204","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI414","nama":"Pemrograman Web Lanjut","sks":3,"hari":"Kamis","jam":"13:00-15:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"08:00-09:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+}
+,
+"2303045037": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI401","nama":"Machine Learning","sks":4,"hari":"Senin","jam":"08:00-10:30","ruang":"G.301","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI402","nama":"Cloud Computing","sks":3,"hari":"Selasa","jam":"10:00-12:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI403","nama":"Manajemen Proyek TI","sks":3,"hari":"Rabu","jam":"13:00-15:00","ruang":"G.205","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI404","nama":"Big Data Analytics","sks":3,"hari":"Kamis","jam":"08:00-10:00","ruang":"Lab.3","dosen":"Dr. Dewi Lestari, M.T"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"09:00-10:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+},
+
+"2303045038": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI411","nama":"Pemrograman Mobile","sks":4,"hari":"Senin","jam":"10:00-12:30","ruang":"Lab.1","dosen":"Dr. Andi Wijaya, M.Kom"},
+    {"kode":"STI412","nama":"Kecerdasan Buatan","sks":3,"hari":"Selasa","jam":"08:00-10:00","ruang":"G.302","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI413","nama":"Sistem Informasi Manajemen","sks":3,"hari":"Rabu","jam":"10:00-12:00","ruang":"G.204","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI414","nama":"Pemrograman Web Lanjut","sks":3,"hari":"Kamis","jam":"13:00-15:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"08:00-09:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+}
+,
+"2303045039": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI401","nama":"Machine Learning","sks":4,"hari":"Senin","jam":"08:00-10:30","ruang":"G.301","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI402","nama":"Cloud Computing","sks":3,"hari":"Selasa","jam":"10:00-12:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI403","nama":"Manajemen Proyek TI","sks":3,"hari":"Rabu","jam":"13:00-15:00","ruang":"G.205","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI404","nama":"Big Data Analytics","sks":3,"hari":"Kamis","jam":"08:00-10:00","ruang":"Lab.3","dosen":"Dr. Dewi Lestari, M.T"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"09:00-10:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+},
+
+"2303045040": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI411","nama":"Pemrograman Mobile","sks":4,"hari":"Senin","jam":"10:00-12:30","ruang":"Lab.1","dosen":"Dr. Andi Wijaya, M.Kom"},
+    {"kode":"STI412","nama":"Kecerdasan Buatan","sks":3,"hari":"Selasa","jam":"08:00-10:00","ruang":"G.302","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI413","nama":"Sistem Informasi Manajemen","sks":3,"hari":"Rabu","jam":"10:00-12:00","ruang":"G.204","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI414","nama":"Pemrograman Web Lanjut","sks":3,"hari":"Kamis","jam":"13:00-15:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"08:00-09:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+}
+,
+"2303045041": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI401","nama":"Machine Learning","sks":4,"hari":"Senin","jam":"08:00-10:30","ruang":"G.301","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI402","nama":"Cloud Computing","sks":3,"hari":"Selasa","jam":"10:00-12:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI403","nama":"Manajemen Proyek TI","sks":3,"hari":"Rabu","jam":"13:00-15:00","ruang":"G.205","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI404","nama":"Big Data Analytics","sks":3,"hari":"Kamis","jam":"08:00-10:00","ruang":"Lab.3","dosen":"Dr. Dewi Lestari, M.T"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"09:00-10:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+},
+
+"2303045042": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI411","nama":"Pemrograman Mobile","sks":4,"hari":"Senin","jam":"10:00-12:30","ruang":"Lab.1","dosen":"Dr. Andi Wijaya, M.Kom"},
+    {"kode":"STI412","nama":"Kecerdasan Buatan","sks":3,"hari":"Selasa","jam":"08:00-10:00","ruang":"G.302","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI413","nama":"Sistem Informasi Manajemen","sks":3,"hari":"Rabu","jam":"10:00-12:00","ruang":"G.204","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI414","nama":"Pemrograman Web Lanjut","sks":3,"hari":"Kamis","jam":"13:00-15:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"08:00-09:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+}
+,
+"2303045043": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI401","nama":"Machine Learning","sks":4,"hari":"Senin","jam":"08:00-10:30","ruang":"G.301","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI402","nama":"Cloud Computing","sks":3,"hari":"Selasa","jam":"10:00-12:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI403","nama":"Manajemen Proyek TI","sks":3,"hari":"Rabu","jam":"13:00-15:00","ruang":"G.205","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI404","nama":"Big Data Analytics","sks":3,"hari":"Kamis","jam":"08:00-10:00","ruang":"Lab.3","dosen":"Dr. Dewi Lestari, M.T"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"09:00-10:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+},
+
+"2303045044": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI411","nama":"Pemrograman Mobile","sks":4,"hari":"Senin","jam":"10:00-12:30","ruang":"Lab.1","dosen":"Dr. Andi Wijaya, M.Kom"},
+    {"kode":"STI412","nama":"Kecerdasan Buatan","sks":3,"hari":"Selasa","jam":"08:00-10:00","ruang":"G.302","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI413","nama":"Sistem Informasi Manajemen","sks":3,"hari":"Rabu","jam":"10:00-12:00","ruang":"G.204","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI414","nama":"Pemrograman Web Lanjut","sks":3,"hari":"Kamis","jam":"13:00-15:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"08:00-09:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+}
+,
+"2303045045": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI401","nama":"Machine Learning","sks":4,"hari":"Senin","jam":"08:00-10:30","ruang":"G.301","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI402","nama":"Cloud Computing","sks":3,"hari":"Selasa","jam":"10:00-12:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI403","nama":"Manajemen Proyek TI","sks":3,"hari":"Rabu","jam":"13:00-15:00","ruang":"G.205","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI404","nama":"Big Data Analytics","sks":3,"hari":"Kamis","jam":"08:00-10:00","ruang":"Lab.3","dosen":"Dr. Dewi Lestari, M.T"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"09:00-10:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+},
+
+"2303045046": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI411","nama":"Pemrograman Mobile","sks":4,"hari":"Senin","jam":"10:00-12:30","ruang":"Lab.1","dosen":"Dr. Andi Wijaya, M.Kom"},
+    {"kode":"STI412","nama":"Kecerdasan Buatan","sks":3,"hari":"Selasa","jam":"08:00-10:00","ruang":"G.302","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI413","nama":"Sistem Informasi Manajemen","sks":3,"hari":"Rabu","jam":"10:00-12:00","ruang":"G.204","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI414","nama":"Pemrograman Web Lanjut","sks":3,"hari":"Kamis","jam":"13:00-15:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"08:00-09:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+}
+,
+"2303045047": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI401","nama":"Machine Learning","sks":4,"hari":"Senin","jam":"08:00-10:30","ruang":"G.301","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI402","nama":"Cloud Computing","sks":3,"hari":"Selasa","jam":"10:00-12:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI403","nama":"Manajemen Proyek TI","sks":3,"hari":"Rabu","jam":"13:00-15:00","ruang":"G.205","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI404","nama":"Big Data Analytics","sks":3,"hari":"Kamis","jam":"08:00-10:00","ruang":"Lab.3","dosen":"Dr. Dewi Lestari, M.T"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"09:00-10:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+},
+
+"2303045048": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI411","nama":"Pemrograman Mobile","sks":4,"hari":"Senin","jam":"10:00-12:30","ruang":"Lab.1","dosen":"Dr. Andi Wijaya, M.Kom"},
+    {"kode":"STI412","nama":"Kecerdasan Buatan","sks":3,"hari":"Selasa","jam":"08:00-10:00","ruang":"G.302","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI413","nama":"Sistem Informasi Manajemen","sks":3,"hari":"Rabu","jam":"10:00-12:00","ruang":"G.204","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI414","nama":"Pemrograman Web Lanjut","sks":3,"hari":"Kamis","jam":"13:00-15:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"08:00-09:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+}
+,
+"2303045049": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI401","nama":"Machine Learning","sks":4,"hari":"Senin","jam":"08:00-10:30","ruang":"G.301","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI402","nama":"Cloud Computing","sks":3,"hari":"Selasa","jam":"10:00-12:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI403","nama":"Manajemen Proyek TI","sks":3,"hari":"Rabu","jam":"13:00-15:00","ruang":"G.205","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI404","nama":"Big Data Analytics","sks":3,"hari":"Kamis","jam":"08:00-10:00","ruang":"Lab.3","dosen":"Dr. Dewi Lestari, M.T"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"09:00-10:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+},
+
+"2303045050": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI411","nama":"Pemrograman Mobile","sks":4,"hari":"Senin","jam":"10:00-12:30","ruang":"Lab.1","dosen":"Dr. Andi Wijaya, M.Kom"},
+    {"kode":"STI412","nama":"Kecerdasan Buatan","sks":3,"hari":"Selasa","jam":"08:00-10:00","ruang":"G.302","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI413","nama":"Sistem Informasi Manajemen","sks":3,"hari":"Rabu","jam":"10:00-12:00","ruang":"G.204","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI414","nama":"Pemrograman Web Lanjut","sks":3,"hari":"Kamis","jam":"13:00-15:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"08:00-09:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+}
+,
+"2303045051": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI401","nama":"Machine Learning","sks":4,"hari":"Senin","jam":"08:00-10:30","ruang":"G.301","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI402","nama":"Cloud Computing","sks":3,"hari":"Selasa","jam":"10:00-12:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI403","nama":"Manajemen Proyek TI","sks":3,"hari":"Rabu","jam":"13:00-15:00","ruang":"G.205","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI404","nama":"Big Data Analytics","sks":3,"hari":"Kamis","jam":"08:00-10:00","ruang":"Lab.3","dosen":"Dr. Dewi Lestari, M.T"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"09:00-10:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+},
+
+"2303045052": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI411","nama":"Pemrograman Mobile","sks":4,"hari":"Senin","jam":"10:00-12:30","ruang":"Lab.1","dosen":"Dr. Andi Wijaya, M.Kom"},
+    {"kode":"STI412","nama":"Kecerdasan Buatan","sks":3,"hari":"Selasa","jam":"08:00-10:00","ruang":"G.302","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI413","nama":"Sistem Informasi Manajemen","sks":3,"hari":"Rabu","jam":"10:00-12:00","ruang":"G.204","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI414","nama":"Pemrograman Web Lanjut","sks":3,"hari":"Kamis","jam":"13:00-15:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"08:00-09:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+}
+,
+"2303045053": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI401","nama":"Machine Learning","sks":4,"hari":"Senin","jam":"08:00-10:30","ruang":"G.301","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI402","nama":"Cloud Computing","sks":3,"hari":"Selasa","jam":"10:00-12:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI403","nama":"Manajemen Proyek TI","sks":3,"hari":"Rabu","jam":"13:00-15:00","ruang":"G.205","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI404","nama":"Big Data Analytics","sks":3,"hari":"Kamis","jam":"08:00-10:00","ruang":"Lab.3","dosen":"Dr. Dewi Lestari, M.T"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"09:00-10:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+},
+
+"2303045054": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI411","nama":"Pemrograman Mobile","sks":4,"hari":"Senin","jam":"10:00-12:30","ruang":"Lab.1","dosen":"Dr. Andi Wijaya, M.Kom"},
+    {"kode":"STI412","nama":"Kecerdasan Buatan","sks":3,"hari":"Selasa","jam":"08:00-10:00","ruang":"G.302","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI413","nama":"Sistem Informasi Manajemen","sks":3,"hari":"Rabu","jam":"10:00-12:00","ruang":"G.204","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI414","nama":"Pemrograman Web Lanjut","sks":3,"hari":"Kamis","jam":"13:00-15:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"08:00-09:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+}
+,
+"2303045055": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI401","nama":"Machine Learning","sks":4,"hari":"Senin","jam":"08:00-10:30","ruang":"G.301","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI402","nama":"Cloud Computing","sks":3,"hari":"Selasa","jam":"10:00-12:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI403","nama":"Manajemen Proyek TI","sks":3,"hari":"Rabu","jam":"13:00-15:00","ruang":"G.205","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI404","nama":"Big Data Analytics","sks":3,"hari":"Kamis","jam":"08:00-10:00","ruang":"Lab.3","dosen":"Dr. Dewi Lestari, M.T"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"09:00-10:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+},
+
+"2303045056": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI411","nama":"Pemrograman Mobile","sks":4,"hari":"Senin","jam":"10:00-12:30","ruang":"Lab.1","dosen":"Dr. Andi Wijaya, M.Kom"},
+    {"kode":"STI412","nama":"Kecerdasan Buatan","sks":3,"hari":"Selasa","jam":"08:00-10:00","ruang":"G.302","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI413","nama":"Sistem Informasi Manajemen","sks":3,"hari":"Rabu","jam":"10:00-12:00","ruang":"G.204","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI414","nama":"Pemrograman Web Lanjut","sks":3,"hari":"Kamis","jam":"13:00-15:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"08:00-09:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+}
+,
+"2303045057": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI401","nama":"Machine Learning","sks":4,"hari":"Senin","jam":"08:00-10:30","ruang":"G.301","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI402","nama":"Cloud Computing","sks":3,"hari":"Selasa","jam":"10:00-12:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI403","nama":"Manajemen Proyek TI","sks":3,"hari":"Rabu","jam":"13:00-15:00","ruang":"G.205","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI404","nama":"Big Data Analytics","sks":3,"hari":"Kamis","jam":"08:00-10:00","ruang":"Lab.3","dosen":"Dr. Dewi Lestari, M.T"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"09:00-10:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+},
+
+"2303045058": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI411","nama":"Pemrograman Mobile","sks":4,"hari":"Senin","jam":"10:00-12:30","ruang":"Lab.1","dosen":"Dr. Andi Wijaya, M.Kom"},
+    {"kode":"STI412","nama":"Kecerdasan Buatan","sks":3,"hari":"Selasa","jam":"08:00-10:00","ruang":"G.302","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI413","nama":"Sistem Informasi Manajemen","sks":3,"hari":"Rabu","jam":"10:00-12:00","ruang":"G.204","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI414","nama":"Pemrograman Web Lanjut","sks":3,"hari":"Kamis","jam":"13:00-15:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"08:00-09:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+}
+,
+"2303045059": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI401","nama":"Machine Learning","sks":4,"hari":"Senin","jam":"08:00-10:30","ruang":"G.301","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI402","nama":"Cloud Computing","sks":3,"hari":"Selasa","jam":"10:00-12:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI403","nama":"Manajemen Proyek TI","sks":3,"hari":"Rabu","jam":"13:00-15:00","ruang":"G.205","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI404","nama":"Big Data Analytics","sks":3,"hari":"Kamis","jam":"08:00-10:00","ruang":"Lab.3","dosen":"Dr. Dewi Lestari, M.T"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"09:00-10:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+},
+
+"2303045060": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI411","nama":"Pemrograman Mobile","sks":4,"hari":"Senin","jam":"10:00-12:30","ruang":"Lab.1","dosen":"Dr. Andi Wijaya, M.Kom"},
+    {"kode":"STI412","nama":"Kecerdasan Buatan","sks":3,"hari":"Selasa","jam":"08:00-10:00","ruang":"G.302","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI413","nama":"Sistem Informasi Manajemen","sks":3,"hari":"Rabu","jam":"10:00-12:00","ruang":"G.204","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI414","nama":"Pemrograman Web Lanjut","sks":3,"hari":"Kamis","jam":"13:00-15:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"08:00-09:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+}
+,
+"2303045061": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI401","nama":"Machine Learning","sks":4,"hari":"Senin","jam":"08:00-10:30","ruang":"G.301","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI402","nama":"Cloud Computing","sks":3,"hari":"Selasa","jam":"10:00-12:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI403","nama":"Manajemen Proyek TI","sks":3,"hari":"Rabu","jam":"13:00-15:00","ruang":"G.205","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI404","nama":"Big Data Analytics","sks":3,"hari":"Kamis","jam":"08:00-10:00","ruang":"Lab.3","dosen":"Dr. Dewi Lestari, M.T"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"09:00-10:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+},
+
+"2303045062": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI411","nama":"Pemrograman Mobile","sks":4,"hari":"Senin","jam":"10:00-12:30","ruang":"Lab.1","dosen":"Dr. Andi Wijaya, M.Kom"},
+    {"kode":"STI412","nama":"Kecerdasan Buatan","sks":3,"hari":"Selasa","jam":"08:00-10:00","ruang":"G.302","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI413","nama":"Sistem Informasi Manajemen","sks":3,"hari":"Rabu","jam":"10:00-12:00","ruang":"G.204","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI414","nama":"Pemrograman Web Lanjut","sks":3,"hari":"Kamis","jam":"13:00-15:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"08:00-09:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+}
+,
+"2303045063": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI401","nama":"Machine Learning","sks":4,"hari":"Senin","jam":"08:00-10:30","ruang":"G.301","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI402","nama":"Cloud Computing","sks":3,"hari":"Selasa","jam":"10:00-12:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI403","nama":"Manajemen Proyek TI","sks":3,"hari":"Rabu","jam":"13:00-15:00","ruang":"G.205","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI404","nama":"Big Data Analytics","sks":3,"hari":"Kamis","jam":"08:00-10:00","ruang":"Lab.3","dosen":"Dr. Dewi Lestari, M.T"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"09:00-10:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+},
+
+"2303045064": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI411","nama":"Pemrograman Mobile","sks":4,"hari":"Senin","jam":"10:00-12:30","ruang":"Lab.1","dosen":"Dr. Andi Wijaya, M.Kom"},
+    {"kode":"STI412","nama":"Kecerdasan Buatan","sks":3,"hari":"Selasa","jam":"08:00-10:00","ruang":"G.302","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI413","nama":"Sistem Informasi Manajemen","sks":3,"hari":"Rabu","jam":"10:00-12:00","ruang":"G.204","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI414","nama":"Pemrograman Web Lanjut","sks":3,"hari":"Kamis","jam":"13:00-15:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"08:00-09:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+}
+,
+"2303045065": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI401","nama":"Machine Learning","sks":4,"hari":"Senin","jam":"08:00-10:30","ruang":"G.301","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI402","nama":"Cloud Computing","sks":3,"hari":"Selasa","jam":"10:00-12:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI403","nama":"Manajemen Proyek TI","sks":3,"hari":"Rabu","jam":"13:00-15:00","ruang":"G.205","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI404","nama":"Big Data Analytics","sks":3,"hari":"Kamis","jam":"08:00-10:00","ruang":"Lab.3","dosen":"Dr. Dewi Lestari, M.T"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"09:00-10:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+},
+
+"2303045066": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI411","nama":"Pemrograman Mobile","sks":4,"hari":"Senin","jam":"10:00-12:30","ruang":"Lab.1","dosen":"Dr. Andi Wijaya, M.Kom"},
+    {"kode":"STI412","nama":"Kecerdasan Buatan","sks":3,"hari":"Selasa","jam":"08:00-10:00","ruang":"G.302","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI413","nama":"Sistem Informasi Manajemen","sks":3,"hari":"Rabu","jam":"10:00-12:00","ruang":"G.204","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI414","nama":"Pemrograman Web Lanjut","sks":3,"hari":"Kamis","jam":"13:00-15:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"08:00-09:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+}
+,
+"2303045067": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI401","nama":"Machine Learning","sks":4,"hari":"Senin","jam":"08:00-10:30","ruang":"G.301","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI402","nama":"Cloud Computing","sks":3,"hari":"Selasa","jam":"10:00-12:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI403","nama":"Manajemen Proyek TI","sks":3,"hari":"Rabu","jam":"13:00-15:00","ruang":"G.205","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI404","nama":"Big Data Analytics","sks":3,"hari":"Kamis","jam":"08:00-10:00","ruang":"Lab.3","dosen":"Dr. Dewi Lestari, M.T"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"09:00-10:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+},
+
+"2303045068": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI411","nama":"Pemrograman Mobile","sks":4,"hari":"Senin","jam":"10:00-12:30","ruang":"Lab.1","dosen":"Dr. Andi Wijaya, M.Kom"},
+    {"kode":"STI412","nama":"Kecerdasan Buatan","sks":3,"hari":"Selasa","jam":"08:00-10:00","ruang":"G.302","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI413","nama":"Sistem Informasi Manajemen","sks":3,"hari":"Rabu","jam":"10:00-12:00","ruang":"G.204","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI414","nama":"Pemrograman Web Lanjut","sks":3,"hari":"Kamis","jam":"13:00-15:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"08:00-09:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+}
+,
+"2303045069": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI401","nama":"Machine Learning","sks":4,"hari":"Senin","jam":"08:00-10:30","ruang":"G.301","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI402","nama":"Cloud Computing","sks":3,"hari":"Selasa","jam":"10:00-12:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI403","nama":"Manajemen Proyek TI","sks":3,"hari":"Rabu","jam":"13:00-15:00","ruang":"G.205","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI404","nama":"Big Data Analytics","sks":3,"hari":"Kamis","jam":"08:00-10:00","ruang":"Lab.3","dosen":"Dr. Dewi Lestari, M.T"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"09:00-10:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+},
+
+"2303045070": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI411","nama":"Pemrograman Mobile","sks":4,"hari":"Senin","jam":"10:00-12:30","ruang":"Lab.1","dosen":"Dr. Andi Wijaya, M.Kom"},
+    {"kode":"STI412","nama":"Kecerdasan Buatan","sks":3,"hari":"Selasa","jam":"08:00-10:00","ruang":"G.302","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI413","nama":"Sistem Informasi Manajemen","sks":3,"hari":"Rabu","jam":"10:00-12:00","ruang":"G.204","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI414","nama":"Pemrograman Web Lanjut","sks":3,"hari":"Kamis","jam":"13:00-15:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"08:00-09:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+}
+,
+"2303045071": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI401","nama":"Machine Learning","sks":4,"hari":"Senin","jam":"08:00-10:30","ruang":"G.301","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI402","nama":"Cloud Computing","sks":3,"hari":"Selasa","jam":"10:00-12:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI403","nama":"Manajemen Proyek TI","sks":3,"hari":"Rabu","jam":"13:00-15:00","ruang":"G.205","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI404","nama":"Big Data Analytics","sks":3,"hari":"Kamis","jam":"08:00-10:00","ruang":"Lab.3","dosen":"Dr. Dewi Lestari, M.T"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"09:00-10:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+},
+
+"2303045072": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI411","nama":"Pemrograman Mobile","sks":4,"hari":"Senin","jam":"10:00-12:30","ruang":"Lab.1","dosen":"Dr. Andi Wijaya, M.Kom"},
+    {"kode":"STI412","nama":"Kecerdasan Buatan","sks":3,"hari":"Selasa","jam":"08:00-10:00","ruang":"G.302","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI413","nama":"Sistem Informasi Manajemen","sks":3,"hari":"Rabu","jam":"10:00-12:00","ruang":"G.204","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI414","nama":"Pemrograman Web Lanjut","sks":3,"hari":"Kamis","jam":"13:00-15:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"08:00-09:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+}
+,
+"2303045073": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI401","nama":"Machine Learning","sks":4,"hari":"Senin","jam":"08:00-10:30","ruang":"G.301","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI402","nama":"Cloud Computing","sks":3,"hari":"Selasa","jam":"10:00-12:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI403","nama":"Manajemen Proyek TI","sks":3,"hari":"Rabu","jam":"13:00-15:00","ruang":"G.205","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI404","nama":"Big Data Analytics","sks":3,"hari":"Kamis","jam":"08:00-10:00","ruang":"Lab.3","dosen":"Dr. Dewi Lestari, M.T"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"09:00-10:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+},
+
+"2303045074": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI411","nama":"Pemrograman Mobile","sks":4,"hari":"Senin","jam":"10:00-12:30","ruang":"Lab.1","dosen":"Dr. Andi Wijaya, M.Kom"},
+    {"kode":"STI412","nama":"Kecerdasan Buatan","sks":3,"hari":"Selasa","jam":"08:00-10:00","ruang":"G.302","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI413","nama":"Sistem Informasi Manajemen","sks":3,"hari":"Rabu","jam":"10:00-12:00","ruang":"G.204","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI414","nama":"Pemrograman Web Lanjut","sks":3,"hari":"Kamis","jam":"13:00-15:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"08:00-09:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+}
+,
+"2303045075": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI401","nama":"Machine Learning","sks":4,"hari":"Senin","jam":"08:00-10:30","ruang":"G.301","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI402","nama":"Cloud Computing","sks":3,"hari":"Selasa","jam":"10:00-12:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI403","nama":"Manajemen Proyek TI","sks":3,"hari":"Rabu","jam":"13:00-15:00","ruang":"G.205","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI404","nama":"Big Data Analytics","sks":3,"hari":"Kamis","jam":"08:00-10:00","ruang":"Lab.3","dosen":"Dr. Dewi Lestari, M.T"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"09:00-10:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+},
+
+"2303045076": {
+  "tahun_akademik": "2024/2025 Genap",
+  "semester": 4,
+  "status": "Disetujui",
+  "tanggal_pengisian": "2025-02-12",
+  "matakuliah": [
+    {"kode":"STI411","nama":"Pemrograman Mobile","sks":4,"hari":"Senin","jam":"10:00-12:30","ruang":"Lab.1","dosen":"Dr. Andi Wijaya, M.Kom"},
+    {"kode":"STI412","nama":"Kecerdasan Buatan","sks":3,"hari":"Selasa","jam":"08:00-10:00","ruang":"G.302","dosen":"Dr. Rini Setiawati, M.T"},
+    {"kode":"STI413","nama":"Sistem Informasi Manajemen","sks":3,"hari":"Rabu","jam":"10:00-12:00","ruang":"G.204","dosen":"Dr. Hendra Kusuma, M.M"},
+    {"kode":"STI414","nama":"Pemrograman Web Lanjut","sks":3,"hari":"Kamis","jam":"13:00-15:00","ruang":"Lab.2","dosen":"Ir. Budi Santoso, M.Kom"},
+    {"kode":"STI405","nama":"Etika Profesi","sks":2,"hari":"Jumat","jam":"08:00-09:30","ruang":"G.102","dosen":"Drs. Wahyu Hidayat, M.Pd"}
+  ]
+}
+}

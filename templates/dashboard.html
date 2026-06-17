@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block title %}Dashboard — SCI SIA{% endblock %}
+{% block page %}dashboard{% endblock %}
+{% block page_title %}Dashboard Mahasiswa{% endblock %}
+{% block content %}
+<div class="dashboard-hero">
+  <div>
+    <div class="hero-title">🎓 Dashboard Mahasiswa</div>
+    <div class="hero-sub">Selamat datang di Sistem Informasi Akademik SCI</div>
+    <div class="hero-fields">
+      <div class="hero-field"><label>🪪 NIM</label><div class="value" id="hero-nim">—</div></div>
+      <div class="hero-field"><label>👤 Nama</label><div class="value" id="hero-nama">—</div></div>
+      <div class="hero-field"><label>📅 Angkatan</label><div class="value" id="hero-angkatan">—</div></div>
+      <div class="hero-field"><label>🎓 Program Studi</label><div class="value" id="hero-prodi">—</div></div>
+      <div class="hero-field"><label>⏳ Batas Masa Studi</label><div class="value" id="hero-batas">—</div></div>
+    </div>
+    <a href="/biodata" class="hero-btn">👁 View Biodata Lengkap</a>
+  </div>
+</div>
+
+<div class="kpi-grid">
+  <div class="kpi-card"><div class="kpi-icon blue">📊</div><div><div class="kpi-label">IPK Kumulatif</div><div class="kpi-value" id="kpi-ipk">—</div><div class="kpi-sub">Indeks Prestasi</div></div></div>
+  <div class="kpi-card"><div class="kpi-icon green">📚</div><div><div class="kpi-label">SKS Ditempuh</div><div class="kpi-value" id="kpi-sks">—</div><div class="kpi-sub">dari 144 SKS</div></div></div>
+  <div class="kpi-card"><div class="kpi-icon amber">🗓</div><div><div class="kpi-label">Semester Aktif</div><div class="kpi-value" id="kpi-semester">—</div><div class="kpi-sub">Tahun Akademik 2024/2025</div></div></div>
+  <div class="kpi-card"><div class="kpi-icon purple">🏆</div><div><div class="kpi-label">Predikat</div><div class="kpi-value" style="font-size:14px;margin-top:4px">Cum Laude</div><div class="kpi-sub">IPK ≥ 3.50</div></div></div>
+</div>
+
+<div class="grid-2 mb-6">
+  <div class="card">
+    <div class="card-header"><div class="card-title">📈 Grafik IP per Semester</div></div>
+    <div class="card-body"><div id="ipk-chart"><div class="loading-state"><div class="spinner"></div></div></div></div>
+  </div>
+  <div class="card">
+    <div class="card-header"><div class="card-title">📢 Pengumuman Terbaru</div><a href="/pengumuman" style="font-size:12px;color:var(--primary);text-decoration:none">Lihat semua →</a></div>
+    <div class="card-body"><div id="dash-pengumuman"><div class="loading-state"><div class="spinner"></div></div></div></div>
+  </div>
+</div>
+
+<div class="card mb-6">
+  <div class="card-header"><div class="card-title">📋 Rekap IP per Semester</div></div>
+  <div class="table-responsive">
+    <table><thead><tr><th>Semester</th><th>Tahun Akademik</th><th>SKS Tempuh</th><th>SKS Lulus</th><th>IP</th><th>Predikat</th></tr></thead>
+    <tbody id="sem-table-body"><tr><td colspan="6" class="text-center text-muted" style="padding:24px">Memuat...</td></tr></tbody></table>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}Transkrip Nilai — SCI SIA{% endblock %}
+{% block page %}transkrip{% endblock %}
+{% block page_title %}Transkrip Nilai{% endblock %}
+{% block content %}
+<div style="display:flex;justify-content:flex-end;margin-bottom:14px;gap:8px">
+  <button class="btn btn-primary" onclick="printPage()">🖨 Cetak Transkrip</button>
+</div>
+<div class="transkrip-header">
+  <div class="transkrip-title">Universitas Smart Campus Indonesia</div>
+  <div class="transkrip-sub">Jl. Inovasi Digital No. 88 Kawasan Edukasi Teknologi Nusantara Kota Bandung 40135</div>
+  <div style="text-align:center;font-size:15px;font-weight:800;margin-bottom:16px;border-bottom:2px solid rgba(255,255,255,.3);padding-bottom:10px">TRANSKRIP NILAI AKADEMIK</div>
+  <div class="transkrip-info">
+    <div class="transkrip-field"><div class="tf-label">Nama Mahasiswa</div><div class="tf-value" id="tr-nama">—</div></div>
+    <div class="transkrip-field"><div class="tf-label">NIM</div><div class="tf-value" id="tr-nim">—</div></div>
+    <div class="transkrip-field"><div class="tf-label">Program Studi</div><div class="tf-value" id="tr-prodi">—</div></div>
+    <div class="transkrip-field"><div class="tf-label">Fakultas</div><div class="tf-value" id="tr-fakultas">—</div></div>
+    <div class="transkrip-field"><div class="tf-label">Angkatan</div><div class="tf-value" id="tr-angkatan">—</div></div>
+    <div class="transkrip-field"><div class="tf-label">Jenjang</div><div class="tf-value" id="tr-jenjang">—</div></div>
+  </div>
+  <div style="display:flex;gap:24px;margin-top:16px;padding-top:14px;border-top:1px solid rgba(255,255,255,.2)">
+    <div><div style="font-size:10px;opacity:.6;text-transform:uppercase">Total SKS</div><div style="font-size:22px;font-weight:800" id="tr-total-sks">—</div></div>
+    <div><div style="font-size:10px;opacity:.6;text-transform:uppercase">IPK</div><div style="font-size:22px;font-weight:800" id="tr-ipk">—</div></div>
+  </div>
+</div>
+<div class="card">
+  <div class="card-header"><div class="card-title">📋 Daftar Nilai Seluruh Mata Kuliah</div></div>
+  <div class="table-responsive">
+    <table>
+      <thead><tr><th>No</th><th>Kode</th><th>Mata Kuliah</th><th class="text-center">SKS</th><th class="text-center">Nilai Angka</th><th class="text-center">Nilai Huruf</th><th class="text-center">Bobot</th></tr></thead>
+      <tbody id="tr-tbody"><tr><td colspan="7" class="text-center" style="padding:32px"><div class="spinner"></div></td></tr></tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}

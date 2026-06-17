@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block title %}Kehadiran — SCI SIA{% endblock %}
+{% block page %}kehadiran{% endblock %}
+{% block page_title %}Rekap Kehadiran{% endblock %}
+{% block content %}
+<div class="grid-3 mb-4">
+  <div class="kpi-card"><div class="kpi-icon green">📅</div><div><div class="kpi-label">Rata-rata Kehadiran</div><div class="kpi-value" id="had-avg">—</div></div></div>
+  <div class="kpi-card"><div class="kpi-icon blue">📚</div><div><div class="kpi-label">Mata Kuliah</div><div class="kpi-value" id="had-mk">—</div><div class="kpi-sub">Semester ini</div></div></div>
+  <div class="kpi-card"><div class="kpi-icon amber">⚠️</div><div><div class="kpi-label">Kehadiran < 75%</div><div class="kpi-value" id="had-danger">—</div><div class="kpi-sub">MK berisiko tidak bisa UAS</div></div></div>
+</div>
+<div class="alert alert-warning">⚠️ Mahasiswa wajib memenuhi minimal <strong>75% kehadiran</strong> untuk dapat mengikuti Ujian Akhir Semester (UAS).</div>
+<div class="card">
+  <div class="card-header">
+    <div class="card-title">📋 Detail Kehadiran per Mata Kuliah</div>
+    <button class="btn btn-outline btn-sm" onclick="printPage()">🖨 Cetak</button>
+  </div>
+  <div class="table-responsive">
+    <table>
+      <thead><tr><th>No</th><th>Kode</th><th>Mata Kuliah</th><th class="text-center">Total Pertemuan</th><th class="text-center">Hadir</th><th class="text-center">Izin</th><th class="text-center">Alpha</th><th>Persentase Kehadiran</th></tr></thead>
+      <tbody id="kehadiran-tbody"><tr><td colspan="8" class="text-center" style="padding:32px"><div class="spinner"></div></td></tr></tbody>
+    </table>
+  </div>
+</div>
+<div class="card" style="margin-top:16px">
+  <div class="card-header"><div class="card-title">📌 Keterangan</div></div>
+  <div class="card-body">
+    <div style="display:flex;gap:20px;flex-wrap:wrap;font-size:13px">
+      <div style="display:flex;align-items:center;gap:8px"><div style="width:14px;height:14px;border-radius:3px;background:linear-gradient(90deg,#16a34a,#4ade80)"></div> ≥ 80% — Sangat Baik</div>
+      <div style="display:flex;align-items:center;gap:8px"><div style="width:14px;height:14px;border-radius:3px;background:linear-gradient(90deg,#d97706,#fbbf24)"></div> 75–79% — Cukup (Batas Minimum UAS)</div>
+      <div style="display:flex;align-items:center;gap:8px"><div style="width:14px;height:14px;border-radius:3px;background:linear-gradient(90deg,#dc2626,#f87171)"></div> < 75% — Tidak Memenuhi Syarat UAS</div>
+    </div>
+  </div>
+</div>
+{% endblock %}
